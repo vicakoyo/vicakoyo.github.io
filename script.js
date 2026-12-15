@@ -914,6 +914,76 @@ const caseStudyData = {
         learning:
             "Demonstrates quality leadership, structured problem solving and the ability to convert customer-quality signals into production improvement."
 
+    },
+
+
+    sharepoint: {
+
+        kicker:
+            "Business Systems • Microsoft 365",
+
+        title:
+            "An internal operating system on SharePoint",
+
+        summary:
+            "An internal operations system on SharePoint, Power Automate and Microsoft Forms for the project register, weekly reporting, Monday meeting cadence, finance controls, dashboards and a decision log.",
+
+        problem:
+            "Project status, weekly reporting, meeting follow-up, finance checks and decisions were spread across files and messages. The team needed one place to run the week.",
+
+        analysis:
+            "The rhythm was already there: a project register, a Monday meeting, weekly reporting, finance controls and decisions that had to stay visible afterwards. The system had to follow that rhythm inside Microsoft 365, with forms for capture and flows for the repeatable handoffs.",
+
+        action:
+            "Directed Claude to build, test and deploy a SharePoint system, then put the project register, weekly reporting, Monday meeting cadence, finance controls, dashboards and decision log into use. Power Automate and Microsoft Forms carry the repeatable steps, and review stays with the people who own the decisions.",
+
+        tools:
+            "SharePoint, Power Automate, Microsoft Forms, dashboards, decision log, and Claude for the build, test and deployment under human review.",
+
+        result:
+            "One internal operating rhythm on Microsoft 365",
+
+        resultDetail:
+            "The project register, weekly reporting, Monday meeting cadence, finance controls, dashboards and decision log run from one SharePoint system.",
+
+        learning:
+            "Shows operating-system design inside Microsoft 365: cadence, controls, visibility and human review, with Claude used to build, test and deploy."
+
+    },
+
+
+    dtc: {
+
+        kicker:
+            "Retail and DTC • Subscription brand",
+
+        title:
+            "Shopify inventory, SKU mapping and warehouse sync",
+
+        summary:
+            "SKU mapping and inventory sync between Shopify and the warehouse for a subscription DTC brand, with multichannel retail operations on the same product picture.",
+
+        problem:
+            "Subscription sales, retail channels and the warehouse each held product and stock records. Fulfilment needed one SKU map and a reliable sync into the warehouse.",
+
+        analysis:
+            "Shopify, the retail channels and the warehouse had to agree on which SKU was which. Inventory could then sync to the warehouse against that map, and multichannel retail could use the same product picture.",
+
+        action:
+            "Mapped SKUs between Shopify and the warehouse, set the inventory sync for the subscription brand, and kept multichannel retail operations on the same product and stock records.",
+
+        tools:
+            "Shopify, SKU mapping, warehouse inventory sync, subscription DTC operations and multichannel retail.",
+
+        result:
+            "Shopify, the warehouse and retail channels shared one SKU and inventory picture",
+
+        resultDetail:
+            "Subscription fulfilment and multichannel retail operations followed the same product map and warehouse sync.",
+
+        learning:
+            "Shows DTC and retail operations together: product structure, inventory discipline and the warehouse link behind subscription and multichannel sales."
+
     }
 
 };
