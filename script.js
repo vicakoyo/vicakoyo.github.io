@@ -914,6 +914,76 @@ const caseStudyData = {
         learning:
             "Demonstrates quality leadership, structured problem solving and the ability to convert customer-quality signals into production improvement."
 
+    },
+
+
+    commandCenter: {
+
+        kicker:
+            "Departmental Operating Dashboard • The Adventure Challenge",
+
+        title:
+            "Supply Chain Command Center and daily CS monitoring dashboard",
+
+        summary:
+            "A departmental Google Sheets operating dashboard for KPI tracking and daily priorities, paired with a daily customer service monitoring dashboard and stock snapshot across Shopify, InfoPlus WMS and ShipBob.",
+
+        problem:
+            "Supply chain and customer service needed a shared view of KPIs, daily priorities, out-of-stock items, open orders and system blocks across Shopify, InfoPlus WMS and ShipBob, without waiting for a company-wide reporting rollout.",
+
+        analysis:
+            "The operating need was departmental visibility: a workbook Victor could use for his own work and KPIs, a department view he could share with Matt, and a daily stock and task snapshot customer service could check. KPI definitions were proposed with AI assistance and approved by Victor.",
+
+        action:
+            "Built the TAC Supply Chain Command Center in Google Sheets, with a Google Apps Script dashboard view on top of the workbook, history backfilled to the start of the role, eight approved company KPIs and a personal scorecard. Also built a daily customer service monitoring dashboard and posted a daily DTC stock snapshot covering out-of-stock items, open orders and site status across InfoPlus, ShipBob and the storefronts.",
+
+        tools:
+            "Google Sheets, Google Apps Script, Shopify, InfoPlus WMS, ShipBob, KPI scorecards, daily priorities and customer service stock snapshots.",
+
+        result:
+            "Departmental operating dashboard in current use",
+
+        resultDetail:
+            "The Supply Chain Command Center is the current departmental operating dashboard and has not yet rolled out company-wide.",
+
+        learning:
+            "Demonstrates practical operating-system design: turning live supply chain and customer service checks into a departmental visibility layer with clear scope boundaries."
+
+    },
+
+
+    aiOperations: {
+
+        kicker:
+            "Human-in-the-loop AI workflows • Supply chain and business operations",
+
+        title:
+            "AI-assisted supply chain and business operations",
+
+        summary:
+            "Practical human-in-the-loop AI workflows designed, configured and operated with Grok / Grok Bot, Claude (Anthropic) and ChatGPT (OpenAI). These tools support the work. They do not run operations autonomously, and Victor did not build the underlying platforms.",
+
+        problem:
+            "Omnichannel retail, 3PL coordination, customer service support and recurring operating work needed faster analysis, exception triage and structured follow-through, while keeping approval and verification with a person.",
+
+        analysis:
+            "The useful pattern was to match each assistant to the operating task: Grok / Grok Bot for day-to-day retail and 3PL coordination support, Claude inside self-hosted n8n assistants, and ChatGPT with connected tools and custom product-specification support for customer service.",
+
+        action:
+            "Uses Grok / Grok Bot workflows to support Walmart, Target, Amazon FBA, ShipBob, inventory reconciliation and exception triage. Configures Claude in self-hosted n8n for the VORA WhatsApp operations assistant and the automated AI intelligence briefing. Uses ChatGPT with MCP / connected tools for Trello work orders, and built a custom ChatGPT product-specification assistant so customer service could retrieve technical product information.",
+
+        tools:
+            "Grok / Grok Bot, Claude (Anthropic), ChatGPT (OpenAI), MCP / tool-use workflows, self-hosted n8n, WhatsApp, Trello, Tavily and human review checkpoints.",
+
+        result:
+            "Human-approved AI support across live operating work",
+
+        resultDetail:
+            "Outputs are reviewed before operational action. The work is workflow design, configuration and operation, not platform development and not autonomous business operations.",
+
+        learning:
+            "Demonstrates responsible AI use in operations: choosing the right assistant, connecting it to real tools and records, and keeping a person in the approval loop."
+
     }
 
 };

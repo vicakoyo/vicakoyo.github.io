@@ -2433,7 +2433,8 @@ a {
 }
 
 
-.automation-card a {
+.automation-card a,
+.automation-card-link {
 
     margin-top: auto;
 
@@ -2444,6 +2445,17 @@ a {
     font-size: 0.67rem;
 
     font-weight: 740;
+}
+
+
+.automation-card.case-trigger {
+    cursor: pointer;
+}
+
+
+.automation-card.case-trigger:focus-visible {
+    outline: 2px solid var(--teal);
+    outline-offset: 3px;
 }
 
 
@@ -4739,6 +4751,21 @@ a {
         flex-direction: column;
 
         align-items: flex-start;
+    }
+
+
+    .automation-more {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 8px;
+    }
+
+
+    .automation-more span {
+        display: none;
     }
 
 
