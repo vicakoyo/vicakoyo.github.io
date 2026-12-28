@@ -944,7 +944,7 @@ const caseStudyData = {
             "Departmental operating dashboard in current use",
 
         resultDetail:
-            "The Supply Chain Command Center is the current departmental operating dashboard. It has not yet rolled out company-wide, and staff adoption beyond the department is not claimed.",
+            "The Supply Chain Command Center is the current departmental operating dashboard and has not yet rolled out company-wide.",
 
         learning:
             "Demonstrates practical operating-system design: turning live supply chain and customer service checks into a departmental visibility layer with clear scope boundaries."

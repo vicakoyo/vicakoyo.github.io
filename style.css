@@ -4754,6 +4754,21 @@ a {
     }
 
 
+    .automation-more {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 8px;
+    }
+
+
+    .automation-more span {
+        display: none;
+    }
+
+
     /* =====================================================
        MOBILE EXPERIENCE TIMELINE
     ===================================================== */
