@@ -1,5 +1,5 @@
 /* =========================================================
-   VICTOR AKOYO — PROFESSIONAL PORTFOLIO
+   VICTOR AKOYO PROFESSIONAL PORTFOLIO
 ========================================================= */
 
 :root {
@@ -1593,6 +1593,20 @@ a {
 
 .transition-metric {
     gap: 7px;
+}
+
+
+.metric-currency {
+    gap: 6px;
+    font-size: 1.62rem;
+    letter-spacing: -0.03em;
+}
+
+
+.metric-prefix {
+    font-size: 0.72em;
+    font-weight: 780;
+    letter-spacing: 0.04em;
 }
 
 
