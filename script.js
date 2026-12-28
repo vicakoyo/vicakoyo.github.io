@@ -1504,7 +1504,23 @@ document
 
             trigger.addEventListener(
                 "click",
-                () => {
+                event => {
+
+                    const nestedLink =
+                        event.target.closest("a");
+
+
+                    if (
+                        nestedLink &&
+                        trigger.contains(
+                            nestedLink
+                        )
+                    ) {
+
+                        event.preventDefault();
+
+                    }
+
 
                     openCaseModal(
                         trigger.dataset.case,
