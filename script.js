@@ -176,7 +176,7 @@ if (
 } else {
 
     /*
-       Only now — after JavaScript is confirmed to be running —
+       Only now, after JavaScript is confirmed to be running,
        do we make reveal elements temporarily hidden.
     */
 
@@ -632,16 +632,16 @@ const caseStudyData = {
             "Historical rate cards, invoice structures, storage models, unloading charges, picking methods and final-mile costs were compared across providers. The review focused on the commercial drivers underneath the headline rates rather than treating logistics as one blended cost.",
 
         action:
-            "Benchmarked providers, negotiated commercial terms and SLAs, redesigned parts of the picking-cost model, challenged invoice structures and led the operational transition from Denholm into a more efficient ArrowXL/RXL model while managing inbound continuity.",
+            "Benchmarked providers, negotiated commercial terms and SLAs, redesigned parts of the picking-cost model, challenged invoice structures and led the operational transition from Denholm into a more efficient ArrowXL/RXL model while managing inbound continuity. Operated against confirmed 3PL and service targets of 95% OTIF, 90% picking accuracy, under 0.2% warehouse damage, 48-hour ad hoc turnaround and 12-hour customer service response.",
 
         tools:
-            "Rate-card and invoice analysis, 3PL commercial negotiation, SLA review, warehouse capacity planning, transition governance, executive reporting and operational issue management.",
+            "Rate-card and invoice analysis, 3PL commercial negotiation, SLA review against OTIF, picking accuracy, damage and response targets, warehouse capacity planning, transition governance, executive reporting and operational issue management.",
 
         result:
-            "~£520K annual logistics savings",
+            "~GBP 520K annual logistics savings",
 
         resultDetail:
-            "Approximately £400K in warehouse/3PL savings plus approximately £120K in final-mile savings.",
+            "Approximately GBP 400K in warehouse/3PL savings plus approximately GBP 120K in final-mile savings. The 95% OTIF, 90% picking accuracy, under 0.2% warehouse damage, 48-hour ad hoc and 12-hour CX figures are operating targets, not recorded achieved results.",
 
         learning:
             "Demonstrates commercial judgement, provider management, negotiation, operating-model redesign and the ability to turn detailed cost analysis into a material business outcome."
@@ -760,7 +760,7 @@ const caseStudyData = {
             "The requirement was broader than running meetings. Vision, quarterly priorities, scorecards, Issues/IDS, current and future accountabilities and department-level execution needed to connect to one operating rhythm.",
 
         action:
-            "Functioned as the internal Integrator: owned the quarterly VTO review cadence, ran SLT Level 10 meetings, managed company and departmental Rocks in Sage HR using RAG status, created and maintained current/future Accountability Charts, owned the Issues List and Microsoft Teams Planner follow-up, operated daily huddles and other tactical meeting rhythms, and ran the weekly Win the Week execution practice.",
+            "Functioned as the internal Integrator: owned the quarterly VTO review cadence, ran SLT Level 10 meetings, managed company and departmental Rocks in Sage HR using RAG status, created and maintained current/future Accountability Charts, owned the Issues List and Microsoft Teams Planner follow-up, operated daily huddles and other tactical meeting rhythms, ran the weekly Win the Week execution practice, and owned the leadership KPI scorecard process recorded as 18 named KPIs.",
 
         tools:
             "EOS/VTO, Level 10s, IDS, quarterly Rocks, Sage HR RAG tracking, current/future Accountability Charts, Microsoft Teams Planner, KPI scorecards, daily huddles, cash-flow tactical reviews and quarterly organisational check-ups.",
@@ -786,7 +786,7 @@ const caseStudyData = {
             "Reducing returns through product and process improvement",
 
         summary:
-            "A cross-functional quality improvement effort spanning supplier quality, packaging, handling, delivery, reverse logistics and product-design changes.",
+            "A cross-functional quality improvement effort spanning supplier quality, packaging, handling, delivery, reverse logistics and product-design changes. The later Rattan Direct role also covered a 10-person customer service team and annual new product launches through stock arrival and go-live.",
 
         problem:
             "Returns were being driven by several failure modes across the product journey, including defects, packaging weaknesses, handling damage and delivery-related issues.",
@@ -795,7 +795,7 @@ const caseStudyData = {
             "Return data, recurring defect patterns, customer photographs, warehouse observations, delivery issues and supplier-quality findings were used to distinguish where failures were occurring and where controls or product changes were needed.",
 
         action:
-            "Coordinated supplier-quality actions, packaging improvements, delivery-quality reviews and reverse-logistics interventions. Product-design changes included moving some feet from plastic to aluminium where transit damage was recurring. China supplier visits also allowed customer evidence to be taken back into manufacturing discussions.",
+            "Coordinated supplier-quality actions, packaging improvements, delivery-quality reviews and reverse-logistics interventions. Product-design changes included moving some feet from plastic to aluminium where transit damage was recurring. China supplier visits also allowed customer evidence to be taken back into manufacturing discussions. Separately from five supply-chain direct reports, managed the 10-person customer service team, including KPIs and approvals for refunds, cancellations and chargebacks, and supported annual new product launches through samples, testing, QC, stock arrival and go-live.",
 
         tools:
             "Return-cause analysis, supplier reviews, customer evidence, packaging reviews, logistics-quality reviews, corrective-action tracking and product-design feedback.",
@@ -906,7 +906,7 @@ const caseStudyData = {
             "Complaint analysis, production inspection, root-cause analysis, corrective action, quality audits and KEBS compliance controls.",
 
         result:
-            "Customer complaints reduced from ~12% to ~5%",
+            "Customer complaints reduced from ~10% to ~5%",
 
         resultDetail:
             "The reduction was achieved while maintaining 100% KEBS audit compliance.",
