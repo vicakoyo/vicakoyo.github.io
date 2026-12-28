@@ -2436,6 +2436,8 @@ a {
 .automation-card a,
 .automation-card-link {
 
+    display: inline-block;
+
     margin-top: auto;
 
     padding-top: 20px;
@@ -2445,6 +2447,8 @@ a {
     font-size: 0.67rem;
 
     font-weight: 740;
+
+    line-height: 1.4;
 }
 
 
@@ -2453,7 +2457,15 @@ a {
 }
 
 
-.automation-card.case-trigger:focus-visible {
+.automation-card.case-trigger:hover a,
+.automation-card a:hover,
+.automation-card-link:hover {
+    color: var(--teal);
+}
+
+
+.automation-card.case-trigger a:focus-visible,
+.automation-card a:focus-visible {
     outline: 2px solid var(--teal);
     outline-offset: 3px;
 }
