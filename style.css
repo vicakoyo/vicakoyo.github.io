@@ -2397,6 +2397,11 @@ a {
 }
 
 
+.automation-icon-blue {
+    background: var(--blue);
+}
+
+
 .automation-card h3 {
 
     margin:
