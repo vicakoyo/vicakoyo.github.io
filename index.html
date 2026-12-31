@@ -163,7 +163,12 @@
 
     <link
         rel="stylesheet"
-        href="style.css?v=20261229-1"
+        href="style.css?v=20261231-1"
+    >
+
+    <link
+        rel="stylesheet"
+        href="assets/vendor/lite-youtube.css?v=20261231-1"
     >
 
 </head>
@@ -235,16 +240,16 @@
                     Impact
                 </a>
 
+                <a href="#automation">
+                    Automation
+                </a>
+
                 <a href="#expertise">
                     Expertise
                 </a>
 
                 <a href="#selected-work">
                     Selected Work
-                </a>
-
-                <a href="#automation">
-                    Automation
                 </a>
 
                 <a href="#experience">
@@ -362,17 +367,15 @@
                             href="#selected-work"
                             class="button button-primary"
                         >
-                            Selected Work
+                            Explore My Work
                         </a>
 
 
                         <a
-                            href="https://github.com/vicakoyo/victor-ai-automation"
+                            href="#automation"
                             class="button hero-automation-button"
-                            target="_blank"
-                            rel="noopener noreferrer"
                         >
-                            Automation Projects
+                            Watch Project Demos
                         </a>
 
 
@@ -772,6 +775,545 @@
                         </span>
 
                     </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================================
+             AUTOMATION
+        ====================================================== -->
+
+        <section
+            id="automation"
+            class="section automation-section"
+        >
+
+            <div class="container">
+
+                <div class="automation-heading reveal">
+
+                    <div>
+
+                        <h2 class="section-title">
+                            Operations &amp; Automation Showcase
+                        </h2>
+
+                        <p class="section-tagline">
+                            Practical systems. Measurable business impact.
+                        </p>
+
+                    </div>
+
+
+                    <a
+                        href="https://github.com/vicakoyo/victor-ai-automation"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="button button-teal"
+                    >
+                        View Full GitHub Portfolio
+                    </a>
+
+                </div>
+
+
+                <p class="showcase-intro reveal">
+                    Practical systems I have designed to reduce manual work,
+                    improve operational visibility and strengthen business controls.
+                </p>
+
+
+                <!--
+                    Showcase videos are rendered from assets/showcase-videos.js.
+                    To add a video later, add one object to SHOWCASE_VIDEOS and
+                    copy the matching HTML card below so the page still reads
+                    correctly if JavaScript does not run.
+                -->
+
+                <div id="showcaseFeatured">
+
+                    <article
+                        class="showcase-featured reveal"
+                        id="showcase-ai-invoicing"
+                    >
+
+                        <div class="showcase-featured-media">
+
+                            <lite-youtube
+                                videoid="8SFpYiB48Cw"
+                                playlabel="Watch AI Does My Invoicing"
+                            >
+
+                                <img
+                                    class="lite-youtube-poster"
+                                    src="assets/thumbnails/ai-invoicing.webp"
+                                    alt="AI Does My Invoicing video thumbnail"
+                                    width="1280"
+                                    height="720"
+                                    loading="lazy"
+                                    decoding="async"
+                                >
+
+                                <a
+                                    class="lite-youtube-fallback"
+                                    href="https://www.youtube.com/watch?v=8SFpYiB48Cw"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                >
+                                    Watch on YouTube
+                                </a>
+
+                            </lite-youtube>
+
+                        </div>
+
+
+                        <div class="showcase-featured-copy">
+
+                            <p class="showcase-kicker">
+                                AI Does My Invoicing
+                            </p>
+
+                            <h3>
+                                Draft invoices prepared from work orders
+                            </h3>
+
+                            <dl class="showcase-details">
+
+                                <div>
+                                    <dt>Problem</dt>
+                                    <dd>
+                                        Invoices were keyed by hand from work orders
+                                        and customer POs spread across two inboxes,
+                                        which risked billing errors, duplicate invoices
+                                        and late payment.
+                                    </dd>
+                                </div>
+
+                                <div>
+                                    <dt>Solution</dt>
+                                    <dd>
+                                        When a work order moves to shipping in Trello,
+                                        an n8n workflow finds the customer's PO in Gmail,
+                                        Gemini AI reads it, and fixed business rules
+                                        validate the customer, products, agreed prices
+                                        and duplicates, then a draft invoice is created
+                                        in Xero with the PO attached for human approval.
+                                    </dd>
+                                </div>
+
+                                <div>
+                                    <dt>Impact</dt>
+                                    <dd>
+                                        About 5 hours saved a week, fewer billing errors
+                                        and no duplicate invoices.
+                                    </dd>
+                                </div>
+
+                            </dl>
+
+                            <div class="showcase-tools">
+                                <span>Trello</span>
+                                <span>Gmail</span>
+                                <span>n8n</span>
+                                <span>Gemini</span>
+                                <span>Xero</span>
+                                <span>Google Drive</span>
+                            </div>
+
+                            <div class="showcase-links">
+                                <a
+                                    href="https://www.youtube.com/watch?v=8SFpYiB48Cw"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                >
+                                    Watch on YouTube
+                                </a>
+                                <a href="#automation-invoicing">
+                                    See related case study
+                                </a>
+                                <a
+                                    href="https://github.com/vicakoyo/victor-ai-automation/tree/main/projects/07-trello-xero-draft-invoicing"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                >
+                                    View invoicing case study
+                                </a>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+
+                <div
+                    id="showcaseGrid"
+                    class="showcase-grid"
+                >
+
+                    <article
+                        class="showcase-card reveal"
+                        id="showcase-three-systems"
+                    >
+
+                        <div class="showcase-card-media">
+
+                            <lite-youtube
+                                videoid="32KoNQftmXk"
+                                playlabel="Watch 3 Systems, 1 Answer"
+                            >
+
+                                <img
+                                    class="lite-youtube-poster"
+                                    src="assets/thumbnails/three-systems-one-answer.webp"
+                                    alt="3 Systems, 1 Answer video thumbnail"
+                                    width="1280"
+                                    height="720"
+                                    loading="lazy"
+                                    decoding="async"
+                                >
+
+                                <a
+                                    class="lite-youtube-fallback"
+                                    href="https://www.youtube.com/watch?v=32KoNQftmXk"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                >
+                                    Watch on YouTube
+                                </a>
+
+                            </lite-youtube>
+
+                        </div>
+
+
+                        <div class="showcase-card-copy">
+
+                            <p class="showcase-kicker">
+                                3 Systems, 1 Answer
+                            </p>
+
+                            <h3>
+                                Sales, paid orders and invoices reconciled together
+                            </h3>
+
+                            <dl class="showcase-details">
+
+                                <div>
+                                    <dt>Problem</dt>
+                                    <dd>
+                                        Sales reports, paid orders and invoices lived
+                                        in three separate systems, so reconciling them
+                                        by hand took hours, especially for historical orders.
+                                    </dd>
+                                </div>
+
+                                <div>
+                                    <dt>Solution</dt>
+                                    <dd>
+                                        An authorised user picks a sales report in Google Drive,
+                                        and n8n pulls paid orders from Trello and invoices
+                                        from Xero (read-only, no ledger changes), compares
+                                        all three and sorts every order into ready to invoice,
+                                        already invoiced, or exceptions, saving an Excel
+                                        exceptions report.
+                                    </dd>
+                                </div>
+
+                                <div>
+                                    <dt>Impact</dt>
+                                    <dd>
+                                        For 200 orders about 10 hours of manual comparison
+                                        becomes about 2 hours of focused review, saving
+                                        about 8 hours per reconciliation.
+                                    </dd>
+                                </div>
+
+                            </dl>
+
+                            <div class="showcase-tools">
+                                <span>n8n</span>
+                                <span>Google Drive</span>
+                                <span>Trello</span>
+                                <span>Xero</span>
+                                <span>Excel</span>
+                            </div>
+
+                            <div class="showcase-links">
+                                <a
+                                    href="https://www.youtube.com/watch?v=32KoNQftmXk"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                >
+                                    Watch on YouTube
+                                </a>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+
+                <div class="showcase-cases-heading reveal">
+
+                    <h3>
+                        Documented automation case studies
+                    </h3>
+
+                    <p>
+                        The project notes below stay in place. The videos above
+                        walk through the invoicing and reconciliation systems.
+                    </p>
+
+                </div>
+
+
+                <div class="automation-grid">
+
+                    <article
+                        class="automation-card reveal case-trigger"
+                        data-case="commandCenter"
+                    >
+                        <span class="automation-number">01</span>
+                        <div class="automation-icon">SC</div>
+                        <h3>Supply Chain Command Center &amp; Daily CS Monitoring Dashboard</h3>
+                        <p>
+                            Departmental Google Sheets dashboard for KPI tracking
+                            and daily priorities, plus a daily customer service
+                            stock snapshot across Shopify, InfoPlus WMS and ShipBob.
+                        </p>
+                        <div class="automation-stack">
+                            Google Sheets • Apps Script • Shopify •
+                            InfoPlus WMS • ShipBob
+                        </div>
+                        <a
+                            href="#automation"
+                            class="automation-card-link"
+                            aria-haspopup="dialog"
+                        >
+                            View case study →
+                        </a>
+                    </article>
+
+                    <article
+                        class="automation-card reveal case-trigger"
+                        data-case="aiOperations"
+                    >
+                        <span class="automation-number">02</span>
+                        <div class="automation-icon automation-icon-violet">AI</div>
+                        <h3>AI-Assisted Supply Chain &amp; Business Operations</h3>
+                        <p>
+                            Human-in-the-loop Grok / Grok Bot, Claude and ChatGPT
+                            workflows for retail, 3PL coordination and
+                            connected-tool work, with review before action.
+                        </p>
+                        <div class="automation-stack">
+                            Grok / Grok Bot • Claude • ChatGPT •
+                            n8n • MCP / tool use
+                        </div>
+                        <a
+                            href="#automation"
+                            class="automation-card-link"
+                            aria-haspopup="dialog"
+                        >
+                            View case study →
+                        </a>
+                    </article>
+
+                    <article class="automation-card reveal" id="automation-grok">
+                        <div class="automation-icon">GB</div>
+                        <h3>Grok Bot Operations</h3>
+                        <p>
+                            Runs operations through role-based Grok Bot systems,
+                            shared playbooks and approval gates. Routine work
+                            moves with the bots, and decisions stay in human review.
+                        </p>
+                        <div class="automation-stack">
+                            Grok Bot • Role-based bots • Shared playbooks • Approval gates
+                        </div>
+                    </article>
+
+                    <article class="automation-card reveal" id="automation-claude">
+                        <div class="automation-icon automation-icon-blue">CL</div>
+                        <h3>Claude SharePoint Build</h3>
+                        <p>
+                            Directs Claude to build, test and deploy an internal
+                            SharePoint system. Design, checks and release stay
+                            under human review.
+                        </p>
+                        <div class="automation-stack">
+                            Claude • SharePoint • Power Automate • Microsoft Forms
+                        </div>
+                        <a href="#work-sharepoint">
+                            View case study →
+                        </a>
+                    </article>
+
+                    <article class="automation-card reveal">
+                        <span class="automation-number">03</span>
+                        <div class="automation-icon automation-icon-violet">VO</div>
+                        <h3>VORA Personal Operations Assistant</h3>
+                        <p>
+                            A WhatsApp-based assistant combining
+                            text and audio, transcription,
+                            conversational memory, structured context,
+                            controlled tools, commitments, check-ins
+                            and external search.
+                        </p>
+                        <div class="automation-stack">
+                            Self-hosted n8n • WhatsApp • Claude / Anthropic •
+                            Groq • Structured Tools • Tavily
+                        </div>
+                        <a
+                            href="https://github.com/vicakoyo/victor-ai-automation/tree/main/projects/04-vora-personal-assistant"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            View case study →
+                        </a>
+                    </article>
+
+                    <article class="automation-card reveal">
+                        <span class="automation-number">04</span>
+                        <div class="automation-icon">MI</div>
+                        <h3>Executive Meeting Intelligence</h3>
+                        <p>
+                            Converts recurring leadership meeting
+                            information into structured AI-assisted
+                            reporting using Microsoft 365 retrieval,
+                            workflow state and Teams delivery.
+                        </p>
+                        <div class="automation-stack">
+                            Make.com • SharePoint • Microsoft Graph •
+                            OpenAI • Teams
+                        </div>
+                        <a
+                            href="https://github.com/vicakoyo/victor-ai-automation/tree/main/projects/02-executive-meeting-intelligence"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            View case study →
+                        </a>
+                    </article>
+
+                    <article class="automation-card reveal" id="automation-invoicing">
+                        <span class="automation-number">05</span>
+                        <div class="automation-icon">TX</div>
+                        <h3>Trello to Xero Draft Invoicing</h3>
+                        <p>
+                            Connects Trello work orders to purchase-order correspondence,
+                            reconciles invoice data and prepares Xero draft invoices
+                            with validation and duplicate checks. Approval stays manual.
+                        </p>
+                        <div class="automation-stack">
+                            n8n • Trello • Gmail • Xero API
+                        </div>
+                        <a href="#showcase-ai-invoicing">
+                            Watch demo →
+                        </a>
+                        <a href="https://github.com/vicakoyo/victor-ai-automation/tree/main/projects/07-trello-xero-draft-invoicing" target="_blank" rel="noopener noreferrer">
+                            View case study →
+                        </a>
+                    </article>
+
+                    <article class="automation-card reveal">
+                        <span class="automation-number">06</span>
+                        <div class="automation-icon automation-icon-amber">CT</div>
+                        <h3>ChatGPT-Assisted Trello Work Orders</h3>
+                        <p>
+                            Uses ChatGPT's connected Trello tools to read order cards,
+                            structure work-order descriptions and apply updates
+                            with established templates and human review.
+                        </p>
+                        <div class="automation-stack">
+                            ChatGPT • Trello • MCP / tool use
+                        </div>
+                        <a href="https://github.com/vicakoyo/victor-ai-automation/tree/main/projects/08-chatgpt-trello-work-order-assistant" target="_blank" rel="noopener noreferrer">
+                            View case study →
+                        </a>
+                    </article>
+
+                </div>
+
+
+                <div class="automation-more reveal">
+
+                    <strong>
+                        Also documented:
+                    </strong>
+
+
+                    <a
+                        href="https://github.com/vicakoyo/victor-ai-automation/tree/main/projects/01-daily-ai-briefing"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        Daily AI Briefing
+                    </a>
+
+
+                    <span>
+                        •
+                    </span>
+
+
+                    <a
+                        href="https://github.com/vicakoyo/victor-ai-automation/tree/main/projects/03-crm-campaign-routing"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        CRM Campaign Routing
+                    </a>
+
+
+                    <span>
+                        •
+                    </span>
+
+
+                    <a
+                        href="https://github.com/vicakoyo/victor-ai-automation/tree/main/projects/05-it-support-triage"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        IT Support Triage
+                    </a>
+
+
+                    <span>
+                        •
+                    </span>
+
+
+                    <a
+                        href="https://github.com/vicakoyo/victor-ai-automation/tree/main/projects/09-australia-post-shipping-document-automation"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        Shipping CSV &amp; Trello Document Filing
+                    </a>
+
+
+                    <span>
+                        •
+                    </span>
+
+
+                    <a
+                        href="https://github.com/vicakoyo/victor-ai-automation"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        Operational AI Intelligence
+                    </a>
 
                 </div>
 
@@ -1494,287 +2036,6 @@
                         </span>
 
                     </article>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- =====================================================
-             AUTOMATION
-        ====================================================== -->
-
-        <section
-            id="automation"
-            class="section automation-section"
-        >
-
-            <div class="container">
-
-                <div class="automation-heading reveal">
-
-                    <div>
-
-                        <h2 class="section-title">
-                            AI-Enabled Operations & Automation
-                        </h2>
-
-                        <p class="section-tagline">
-                            Technology as part of the operating system, including Grok Bot, Claude and ChatGPT.
-                        </p>
-
-                    </div>
-
-
-                    <a
-                        href="https://github.com/vicakoyo/victor-ai-automation"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="button button-teal"
-                    >
-                        View Full GitHub Portfolio
-                    </a>
-
-                </div>
-
-
-                <div class="automation-grid">
-
-                    <article
-                        class="automation-card reveal case-trigger"
-                        data-case="commandCenter"
-                    >
-                        <span class="automation-number">01</span>
-                        <div class="automation-icon">SC</div>
-                        <h3>Supply Chain Command Center &amp; Daily CS Monitoring Dashboard</h3>
-                        <p>
-                            Departmental Google Sheets dashboard for KPI tracking
-                            and daily priorities, plus a daily customer service
-                            stock snapshot across Shopify, InfoPlus WMS and ShipBob.
-                        </p>
-                        <div class="automation-stack">
-                            Google Sheets • Apps Script • Shopify •
-                            InfoPlus WMS • ShipBob
-                        </div>
-                        <a
-                            href="#automation"
-                            class="automation-card-link"
-                            aria-haspopup="dialog"
-                        >
-                            View case study →
-                        </a>
-                    </article>
-
-                    <article
-                        class="automation-card reveal case-trigger"
-                        data-case="aiOperations"
-                    >
-                        <span class="automation-number">02</span>
-                        <div class="automation-icon automation-icon-violet">AI</div>
-                        <h3>AI-Assisted Supply Chain &amp; Business Operations</h3>
-                        <p>
-                            Human-in-the-loop Grok / Grok Bot, Claude and ChatGPT
-                            workflows for retail, 3PL coordination and
-                            connected-tool work, with review before action.
-                        </p>
-                        <div class="automation-stack">
-                            Grok / Grok Bot • Claude • ChatGPT •
-                            n8n • MCP / tool use
-                        </div>
-                        <a
-                            href="#automation"
-                            class="automation-card-link"
-                            aria-haspopup="dialog"
-                        >
-                            View case study →
-                        </a>
-                    </article>
-
-                    <article class="automation-card reveal" id="automation-grok">
-                        <div class="automation-icon">GB</div>
-                        <h3>Grok Bot Operations</h3>
-                        <p>
-                            Runs operations through role-based Grok Bot systems,
-                            shared playbooks and approval gates. Routine work
-                            moves with the bots, and decisions stay in human review.
-                        </p>
-                        <div class="automation-stack">
-                            Grok Bot • Role-based bots • Shared playbooks • Approval gates
-                        </div>
-                    </article>
-
-                    <article class="automation-card reveal" id="automation-claude">
-                        <div class="automation-icon automation-icon-blue">CL</div>
-                        <h3>Claude SharePoint Build</h3>
-                        <p>
-                            Directs Claude to build, test and deploy an internal
-                            SharePoint system. Design, checks and release stay
-                            under human review.
-                        </p>
-                        <div class="automation-stack">
-                            Claude • SharePoint • Power Automate • Microsoft Forms
-                        </div>
-                        <a href="#work-sharepoint">
-                            View case study →
-                        </a>
-                    </article>
-
-                    <article class="automation-card reveal">
-                        <span class="automation-number">03</span>
-                        <div class="automation-icon automation-icon-violet">VO</div>
-                        <h3>VORA Personal Operations Assistant</h3>
-                        <p>
-                            A WhatsApp-based assistant combining
-                            text and audio, transcription,
-                            conversational memory, structured context,
-                            controlled tools, commitments, check-ins
-                            and external search.
-                        </p>
-                        <div class="automation-stack">
-                            Self-hosted n8n • WhatsApp • Claude / Anthropic •
-                            Groq • Structured Tools • Tavily
-                        </div>
-                        <a
-                            href="https://github.com/vicakoyo/victor-ai-automation/tree/main/projects/04-vora-personal-assistant"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                        >
-                            View case study →
-                        </a>
-                    </article>
-
-                    <article class="automation-card reveal">
-                        <span class="automation-number">04</span>
-                        <div class="automation-icon">MI</div>
-                        <h3>Executive Meeting Intelligence</h3>
-                        <p>
-                            Converts recurring leadership meeting
-                            information into structured AI-assisted
-                            reporting using Microsoft 365 retrieval,
-                            workflow state and Teams delivery.
-                        </p>
-                        <div class="automation-stack">
-                            Make.com • SharePoint • Microsoft Graph •
-                            OpenAI • Teams
-                        </div>
-                        <a
-                            href="https://github.com/vicakoyo/victor-ai-automation/tree/main/projects/02-executive-meeting-intelligence"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                        >
-                            View case study →
-                        </a>
-                    </article>
-
-                    <article class="automation-card reveal">
-                        <span class="automation-number">05</span>
-                        <div class="automation-icon">TX</div>
-                        <h3>Trello to Xero Draft Invoicing</h3>
-                        <p>
-                            Connects Trello work orders to purchase-order correspondence,
-                            reconciles invoice data and prepares Xero draft invoices
-                            with validation and duplicate checks. Approval stays manual.
-                        </p>
-                        <div class="automation-stack">
-                            n8n • Trello • Gmail • Xero API
-                        </div>
-                        <a href="https://github.com/vicakoyo/victor-ai-automation/tree/main/projects/07-trello-xero-draft-invoicing" target="_blank" rel="noopener noreferrer">
-                            View case study →
-                        </a>
-                    </article>
-
-                    <article class="automation-card reveal">
-                        <span class="automation-number">06</span>
-                        <div class="automation-icon automation-icon-amber">CT</div>
-                        <h3>ChatGPT-Assisted Trello Work Orders</h3>
-                        <p>
-                            Uses ChatGPT's connected Trello tools to read order cards,
-                            structure work-order descriptions and apply updates
-                            with established templates and human review.
-                        </p>
-                        <div class="automation-stack">
-                            ChatGPT • Trello • MCP / tool use
-                        </div>
-                        <a href="https://github.com/vicakoyo/victor-ai-automation/tree/main/projects/08-chatgpt-trello-work-order-assistant" target="_blank" rel="noopener noreferrer">
-                            View case study →
-                        </a>
-                    </article>
-
-                </div>
-
-
-                <div class="automation-more reveal">
-
-                    <strong>
-                        Also documented:
-                    </strong>
-
-
-                    <a
-                        href="https://github.com/vicakoyo/victor-ai-automation/tree/main/projects/01-daily-ai-briefing"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                    >
-                        Daily AI Briefing
-                    </a>
-
-
-                    <span>
-                        •
-                    </span>
-
-
-                    <a
-                        href="https://github.com/vicakoyo/victor-ai-automation/tree/main/projects/03-crm-campaign-routing"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                    >
-                        CRM Campaign Routing
-                    </a>
-
-
-                    <span>
-                        •
-                    </span>
-
-
-                    <a
-                        href="https://github.com/vicakoyo/victor-ai-automation/tree/main/projects/05-it-support-triage"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                    >
-                        IT Support Triage
-                    </a>
-
-
-                    <span>
-                        •
-                    </span>
-
-
-                    <a
-                        href="https://github.com/vicakoyo/victor-ai-automation/tree/main/projects/09-australia-post-shipping-document-automation"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                    >
-                        Shipping CSV &amp; Trello Document Filing
-                    </a>
-
-
-                    <span>
-                        •
-                    </span>
-
-
-                    <a
-                        href="https://github.com/vicakoyo/victor-ai-automation"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                    >
-                        Operational AI Intelligence
-                    </a>
 
                 </div>
 
@@ -2562,7 +2823,9 @@
          JAVASCRIPT
     ====================================================== -->
 
-    <script src="script.js?v=20261229-1"></script>
+    <script src="assets/vendor/lite-youtube.js?v=20261231-1"></script>
+    <script src="assets/showcase-videos.js?v=20261231-1"></script>
+    <script src="script.js?v=20261231-1"></script>
 
 </body>
 

@@ -1,0 +1,108 @@
+lite-youtube {
+
+    position: relative;
+
+    display: block;
+
+    width: 100%;
+
+    aspect-ratio: 16 / 9;
+
+    overflow: hidden;
+
+    background: #0b283b;
+
+    cursor: pointer;
+}
+
+
+.lite-youtube-poster {
+
+    display: block;
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+}
+
+
+.lite-youtube-play {
+
+    position: absolute;
+
+    inset: 0;
+
+    width: 100%;
+
+    height: 100%;
+
+    border: 0;
+
+    padding: 0;
+
+    background:
+        transparent
+        url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 68 48'><path d='M66.52 7.74c-.78-2.93-2.49-5.41-5.42-6.19C55.79.13 34 0 34 0S12.21.13 6.9 1.55c-2.93.78-4.63 3.26-5.42 6.19C.06 13.05 0 24 0 24s.06 10.95 1.48 16.26c.78 2.93 2.49 5.41 5.42 6.19C12.21 47.87 34 48 34 48s21.79-.13 27.1-1.55c2.93-.78 4.64-3.26 5.42-6.19C67.94 34.95 68 24 68 24s-.06-10.95-1.48-16.26z' fill='%23c4302b'/><path d='M45 24 27 14v20' fill='white'/></svg>")
+        center / 68px 48px
+        no-repeat;
+
+    cursor: pointer;
+}
+
+
+.lite-youtube-play:focus-visible {
+
+    outline: 3px solid rgba(255, 255, 255, 0.85);
+
+    outline-offset: -6px;
+}
+
+
+lite-youtube.is-playing .lite-youtube-poster,
+lite-youtube.is-playing .lite-youtube-play,
+lite-youtube.is-playing .lite-youtube-fallback {
+
+    opacity: 0;
+
+    pointer-events: none;
+}
+
+
+lite-youtube iframe {
+
+    position: absolute;
+
+    inset: 0;
+
+    width: 100%;
+
+    height: 100%;
+
+    border: 0;
+}
+
+
+.lite-youtube-fallback {
+
+    position: absolute;
+
+    right: 10px;
+
+    bottom: 10px;
+
+    z-index: 2;
+
+    padding: 5px 8px;
+
+    border-radius: 6px;
+
+    background: rgba(11, 40, 59, 0.82);
+
+    color: #ffffff;
+
+    font-size: 0.62rem;
+
+    font-weight: 700;
+}
