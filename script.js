@@ -46,6 +46,7 @@ function closeMobileMenu({ returnFocus = false } = {}) {
     }
 
     mainNav.classList.remove("open");
+    document.body.classList.remove("nav-open");
 
     if (mobileMenuButton) {
 
@@ -78,6 +79,11 @@ if (
 
             const isOpen =
                 mainNav.classList.toggle("open");
+
+            document.body.classList.toggle(
+                "nav-open",
+                isOpen
+            );
 
             mobileMenuButton.setAttribute(
                 "aria-expanded",
@@ -180,8 +186,53 @@ if (
        do we make reveal elements temporarily hidden.
     */
 
+    function revealElement(element) {
+
+        element.classList.add("visible");
+
+    }
+
+
+    function revealNearViewport() {
+
+        revealElements.forEach(
+            element => {
+
+                if (
+                    element.classList.contains("visible")
+                ) {
+                    return;
+                }
+
+                const rect =
+                    element.getBoundingClientRect();
+
+                if (
+                    rect.top < window.innerHeight + 96 &&
+                    rect.bottom > -48
+                ) {
+                    revealElement(element);
+                }
+
+            }
+        );
+
+    }
+
+
     revealElements.forEach(
         element => {
+
+            const rect =
+                element.getBoundingClientRect();
+
+            if (
+                rect.top < window.innerHeight &&
+                rect.bottom > 0
+            ) {
+                element.classList.add("visible");
+                return;
+            }
 
             element.classList.add(
                 "reveal-pending"
@@ -206,8 +257,8 @@ if (
                         }
 
 
-                        entry.target.classList.add(
-                            "visible"
+                        revealElement(
+                            entry.target
                         );
 
 
@@ -221,9 +272,9 @@ if (
             },
 
             {
-                threshold: 0.1,
+                threshold: 0.01,
                 rootMargin:
-                    "0px 0px -25px 0px"
+                    "96px 0px 96px 0px"
             }
 
         );
@@ -232,11 +283,45 @@ if (
     revealElements.forEach(
         element => {
 
-            revealObserver.observe(
-                element
-            );
+            if (
+                !element.classList.contains("visible")
+            ) {
+                revealObserver.observe(
+                    element
+                );
+            }
 
         }
+    );
+
+
+    let revealTick = 0;
+
+    function scheduleRevealCheck() {
+
+        if (revealTick) {
+            return;
+        }
+
+        revealTick = window.requestAnimationFrame(
+            () => {
+                revealTick = 0;
+                revealNearViewport();
+            }
+        );
+
+    }
+
+
+    window.addEventListener(
+        "scroll",
+        scheduleRevealCheck,
+        { passive: true }
+    );
+
+    window.addEventListener(
+        "resize",
+        scheduleRevealCheck
     );
 
 
@@ -247,31 +332,17 @@ if (
     */
 
     window.setTimeout(
+        revealNearViewport,
+        400
+    );
+
+    window.setTimeout(
         () => {
-
             revealElements.forEach(
-                element => {
-
-                    const rect =
-                        element.getBoundingClientRect();
-
-
-                    if (
-                        rect.top <
-                        window.innerHeight * 1.25
-                    ) {
-
-                        element.classList.add(
-                            "visible"
-                        );
-
-                    }
-
-                }
+                revealElement
             );
-
         },
-        1200
+        2500
     );
 
 }
@@ -288,7 +359,7 @@ const counters =
 
 
 const COUNTER_DURATION =
-    1400;
+    800;
 
 
 function easeOutCubic(
@@ -473,9 +544,42 @@ if (counters.length) {
             }
         );
 
+        window.setTimeout(
+            () => {
+                counters.forEach(
+                    animateCounter
+                );
+            },
+            2200
+        );
+
     }
 
 }
+
+function settleCounter(counter) {
+
+    if (!counter) {
+        return;
+    }
+
+    const target =
+        counter.dataset.target;
+
+    if (target) {
+        counter.textContent = target;
+    }
+
+}
+
+window.setTimeout(
+    () => {
+        counters.forEach(
+            settleCounter
+        );
+    },
+    2800
+);
 
 
 /* =========================================================
@@ -2441,7 +2545,7 @@ window.addEventListener(
 
         if (
             window.innerWidth >
-                760 &&
+                768 &&
             mainNav
         ) {
 
@@ -2465,6 +2569,9 @@ if (expandProjects && projectLibrary) {
     expandProjects.addEventListener("click", () => {
 
         const expanded = expandProjects.getAttribute("aria-expanded") === "true";
+        const compactLibrary = window.matchMedia("(max-width: 768px)").matches;
+
+        projectLibrary.classList.toggle("is-expanded", !expanded);
 
         projectLibrary.querySelectorAll(".project-card").forEach(card => {
             card.hidden = expanded ? card.dataset.extra === "true" : false;
@@ -2472,7 +2579,7 @@ if (expandProjects && projectLibrary) {
 
         if (!expanded) {
             projectLibrary.querySelectorAll(".project-card").forEach((card, index) => {
-                if (index > 2) {
+                if (compactLibrary || index > 1) {
                     card.dataset.extra = "true";
                 }
             });
@@ -2531,12 +2638,201 @@ if (operatingFramework) {
 
 if (mobileMenuButton) {
 
-    mobileMenuButton.addEventListener("click", () => {
+    mobileMenuButton.addEventListener("click", event => {
         const open = mobileMenuButton.getAttribute("aria-expanded") === "true";
         mobileMenuButton.setAttribute(
             "aria-label",
             open ? "Close navigation menu" : "Open navigation menu"
         );
+
+        if (event.detail > 0) {
+            mobileMenuButton.blur();
+        }
     });
 
+}
+
+
+const chinaPhotosToggle = document.getElementById("chinaPhotosToggle");
+const chinaFeature = document.getElementById("work-china");
+
+if (chinaPhotosToggle && chinaFeature) {
+    chinaPhotosToggle.addEventListener("click", () => {
+        const open = chinaFeature.classList.toggle("photos-open");
+        chinaPhotosToggle.setAttribute("aria-expanded", String(open));
+        chinaPhotosToggle.textContent = open ? "Hide photographs" : "View 3 photographs";
+    });
+}
+
+
+document.addEventListener("click", event => {
+    const toggle = event.target.closest(".gallery-details-toggle");
+    if (!toggle) {
+        return;
+    }
+
+    const details = document.getElementById(toggle.getAttribute("aria-controls"));
+    if (!details) {
+        return;
+    }
+
+    const open = details.hidden;
+    details.hidden = !open;
+    toggle.setAttribute("aria-expanded", String(open));
+});
+
+
+const earlierExperienceToggle = document.getElementById("earlierExperienceToggle");
+const earlierExperience = document.getElementById("earlierExperience");
+
+if (earlierExperienceToggle && earlierExperience) {
+    earlierExperienceToggle.addEventListener("click", () => {
+        const open = earlierExperience.hidden;
+        earlierExperience.hidden = !open;
+        earlierExperienceToggle.setAttribute("aria-expanded", String(open));
+        earlierExperienceToggle.textContent = open ? "Hide earlier experience" : "Expand earlier experience";
+    });
+}
+
+
+const savingsBars = document.getElementById("savingsBars");
+
+if (savingsBars) {
+
+    const showBars = () => {
+        savingsBars.classList.add("is-visible");
+        savingsBars.classList.remove("is-armed");
+    };
+
+    if (reducedMotion || !("IntersectionObserver" in window)) {
+        showBars();
+    } else {
+        savingsBars.classList.add("is-armed");
+        const barsObserver = new IntersectionObserver(entries => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    showBars();
+                    barsObserver.disconnect();
+                }
+            });
+        }, { threshold: 0.35 });
+        barsObserver.observe(savingsBars);
+        window.setTimeout(showBars, 2400);
+    }
+
+}
+
+
+const journey = document.getElementById("order-journey");
+const journeyProgress = document.getElementById("journeyProgress");
+const journeyParcel = document.getElementById("journeyParcel");
+const journeySteps = journey ? journey.querySelectorAll(".journey-steps li") : [];
+
+function setJourneyProgress(progress) {
+
+    const clamped = Math.min(1, Math.max(0, progress));
+
+    if (journeyProgress) {
+        journeyProgress.style.transform = "scaleX(" + clamped + ")";
+    }
+
+    if (journeyParcel) {
+        journeyParcel.style.left = (clamped * 100) + "%";
+        journeyParcel.style.marginLeft = clamped > 0.98 ? "-20px" : "0";
+    }
+
+    const active = Math.min(journeySteps.length - 1, Math.floor(clamped * journeySteps.length));
+
+    journeySteps.forEach((step, index) => {
+        step.classList.toggle("is-active", index <= active);
+    });
+
+}
+
+if (journey) {
+
+    if (reducedMotion) {
+        setJourneyProgress(1);
+    } else {
+        journey.classList.add("is-armed");
+        setJourneyProgress(0);
+
+        let journeyTick = 0;
+
+        const updateJourney = () => {
+            journeyTick = 0;
+            const rect = journey.getBoundingClientRect();
+            const start = window.innerHeight * 0.72;
+            const end = window.innerHeight * 0.28;
+            const travel = Math.max(1, rect.height - window.innerHeight + start);
+            const progress = (start - rect.top) / travel;
+            setJourneyProgress(progress);
+        };
+
+        const scheduleJourney = () => {
+            if (journeyTick) {
+                return;
+            }
+            journeyTick = window.requestAnimationFrame(updateJourney);
+        };
+
+        window.addEventListener("scroll", scheduleJourney, { passive: true });
+        window.addEventListener("resize", scheduleJourney);
+        updateJourney();
+        window.setTimeout(() => {
+            setJourneyProgress(1);
+            journey.classList.add("journey-complete");
+        }, 4000);
+    }
+
+}
+
+
+const towerScenarios = {
+    inventory: {
+        title: "Projected stock cover below target",
+        data: "Sample inventory and demand figures",
+        analysis: "Review demand, inbound shipments and supplier lead times.",
+        decision: "Confirm replenishment or reallocate available stock.",
+        outcome: "Stock availability returns to the sample target."
+    },
+    retail: {
+        title: "Retail channel stock mismatch",
+        data: "Sample retail and warehouse availability figures",
+        analysis: "Compare channel demand with warehouse and store stock.",
+        decision: "Approve a transfer or hold the order for review.",
+        outcome: "The sample order is allocated without overselling."
+    },
+    invoicing: {
+        title: "Purchase order does not match the work order",
+        data: "Sample work order, purchase order and price list",
+        analysis: "Check customer, products, agreed prices and duplicates.",
+        decision: "Hold the draft invoice for human approval.",
+        outcome: "Only a validated draft proceeds to review."
+    }
+};
+
+const towerTabs = document.querySelectorAll(".tower-tabs [data-scenario]");
+const towerPanel = document.getElementById("tower-panel");
+
+if (towerTabs.length && towerPanel) {
+    towerTabs.forEach(tab => {
+        tab.addEventListener("click", () => {
+            const scenario = towerScenarios[tab.dataset.scenario];
+            if (!scenario) {
+                return;
+            }
+
+            towerTabs.forEach(item => {
+                item.setAttribute("aria-selected", String(item === tab));
+            });
+
+            towerPanel.setAttribute("aria-labelledby", tab.id);
+            document.getElementById("towerTitle").textContent = scenario.title;
+            document.getElementById("towerData").textContent = scenario.data;
+            document.getElementById("towerAnalysis").textContent = scenario.analysis;
+            document.getElementById("towerDecision").textContent = scenario.decision;
+            document.getElementById("towerOutcome").textContent = scenario.outcome;
+        });
+    });
 }

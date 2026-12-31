@@ -35,7 +35,7 @@
                 "@id": "https://victorakoyo.com/#person",
                 "name": "Victor Akoyo",
                 "url": "https://victorakoyo.com/",
-                "image": "https://victorakoyo.com/victor-akoyo-portrait.png.jpeg",
+                "image": "https://victorakoyo.com/assets/portrait/victor-960.webp",
                 "jobTitle": "Supply Chain and Operations Manager",
                 "sameAs": [
                     "https://www.linkedin.com/in/victorakoyo/",
@@ -47,9 +47,9 @@
     </script>
     <link rel="preload" href="assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="victor-akoyo-portrait.png.jpeg" as="image">
-    <link rel="stylesheet" href="style.css?v=20261231-5">
-    <link rel="stylesheet" href="assets/vendor/lite-youtube.css?v=20261231-5">
+    <link rel="preload" href="assets/portrait/victor-720.webp" as="image" type="image/webp">
+    <link rel="stylesheet" href="style.css?v=20261231-10">
+    <link rel="stylesheet" href="assets/vendor/lite-youtube.css?v=20261231-10">
 </head>
 <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -79,19 +79,23 @@
             <div class="hero-grid-lines" aria-hidden="true"></div>
             <div class="container">
                 <div class="hero-layout">
-                    <div class="hero-content reveal">
-                        <p class="eyebrow">Victor Akoyo / Operations and supply chain leader</p>
-                        <h1>I build operations that scale.</h1>
-                        <p class="hero-lead">I lead international supply chains, build accountable teams and improve business performance through disciplined execution, process redesign and intelligent automation.</p>
-                        <p class="hero-support">8+ years of experience across eCommerce, retail, manufacturing and business operations.</p>
-                        <div class="hero-actions">
-                            <a class="button button-primary" href="#impact">Explore my work</a>
-                            <a class="button button-secondary" href="Victor_Akoyo_Master_Operations_Supply_Chain_Quality_Technology_CV.pdf" target="_blank" rel="noopener noreferrer">View CV</a>
+                    <div class="hero-intro">
+                        <div class="hero-identity">
+                            <p class="eyebrow">Operations and supply chain leader</p>
+                            <p class="hero-identity-place">Nairobi, Kenya</p>
                         </div>
-                        <p class="hero-meta">
-                            <span>Nairobi, Kenya</span>
-                            <span><i class="availability-dot" aria-hidden="true"></i>Open to opportunities</span>
-                        </p>
+                        <h1>I build operations that scale.</h1>
+                        <p class="hero-lead">International supply chains, accountable teams and measurable business improvement.</p>
+                        <p class="hero-support">8+ years of experience across eCommerce, retail, manufacturing and business operations.</p>
+                    </div>
+                    <div class="hero-portrait">
+                        <div class="hero-portrait-stage">
+                            <div class="hero-portrait-glow" aria-hidden="true"></div>
+                            <div class="hero-portrait-panel" aria-hidden="true"></div>
+                            <img src="assets/portrait/victor-720.webp" srcset="assets/portrait/victor-cutout-240.webp 240w, assets/portrait/victor-cutout-360.webp 360w, assets/portrait/victor-480.webp 480w, assets/portrait/victor-720.webp 720w, assets/portrait/victor-960.webp 960w" sizes="(max-width: 768px) 168px, (max-width: 1040px) 34vw, 30vw" alt="Victor Akoyo, operations and supply chain leader" width="720" height="883" decoding="sync" fetchpriority="high">
+                        </div>
+                    </div>
+                    <div class="hero-follow">
                         <div class="hero-proof" aria-label="Selected professional impact">
                             <a href="#impact">
                                 <strong>GBP 520k</strong>
@@ -101,14 +105,18 @@
                                 <strong>12% to 4%</strong>
                                 <span>Returns by CBM</span>
                             </a>
-                            <a href="#work-logistics">
+                            <a href="#impact">
                                 <strong>1,000+</strong>
                                 <span>SKUs managed</span>
                             </a>
                         </div>
-                    </div>
-                    <div class="hero-portrait reveal">
-                        <img src="victor-akoyo-portrait.png.jpeg" alt="Victor Akoyo, operations and supply chain leader" width="960" height="1280">
+                        <div class="hero-actions">
+                            <a class="button button-primary" href="#impact">Explore my work</a>
+                            <a class="button button-secondary" href="Victor_Akoyo_Master_Operations_Supply_Chain_Quality_Technology_CV.pdf" target="_blank" rel="noopener noreferrer">View CV</a>
+                        </div>
+                        <p class="hero-meta">
+                            <span><i class="availability-dot" aria-hidden="true"></i>Open to opportunities</span>
+                        </p>
                     </div>
                 </div>
             </div>
@@ -116,20 +124,43 @@
 
         <section class="flagship" id="impact">
             <div class="container">
-                <p class="eyebrow">Flagship case study · Rattan Direct</p>
-                <h2>How I redesigned logistics to save GBP 520,000 annually.</h2>
+                <p class="section-kicker">Flagship case study · Rattan Direct</p>
+                <h2>Redesigning logistics. Delivering annual savings.</h2>
                 <p class="flagship-metric">GBP <span class="counter" data-start="0" data-target="520">520</span>,000</p>
-                <p>Annual logistics savings from warehouse, 3PL and final-mile optimisation. I led a commercial and operational transformation covering warehouse selection, 3PL negotiation, storage economics, picking charges, carrier performance and last-mile delivery.</p>
-                <div class="savings-split">
-                    <div>
-                        <strong>GBP 400k</strong>
-                        <span>Warehouse and 3PL savings</span>
+                <p class="flagship-metric-label">Annual logistics savings</p>
+                <p>I led the redesign of warehouse, 3PL and last-mile operations for a UK eCommerce business. The work covered provider selection, commercial negotiation, storage and picking economics, carrier performance and the transition to a more efficient logistics model.</p>
+                <div class="savings-bars" id="savingsBars" aria-label="Savings breakdown">
+                    <div class="savings-bar savings-bar-major">
+                        <div class="savings-bar-meta">
+                            <span>Warehouse and 3PL</span>
+                            <strong>GBP 400k</strong>
+                        </div>
+                        <div class="savings-bar-track"><i style="width: 76.9%"></i></div>
+                        <span class="savings-bar-share">76.9% of savings</span>
                     </div>
-                    <div>
-                        <strong>GBP 120k</strong>
-                        <span>Final-mile savings</span>
+                    <div class="savings-bar savings-bar-minor">
+                        <div class="savings-bar-meta">
+                            <span>Last-mile delivery</span>
+                            <strong>GBP 120k</strong>
+                        </div>
+                        <div class="savings-bar-track"><i style="width: 23.1%"></i></div>
+                        <span class="savings-bar-share">23.1% of savings</span>
                     </div>
                 </div>
+                <ol class="flagship-story">
+                    <li>
+                        <strong>01 Diagnose</strong>
+                        <span>Identify cost drivers across storage, handling, picking and delivery.</span>
+                    </li>
+                    <li>
+                        <strong>02 Redesign</strong>
+                        <span>Negotiate a better model through provider selection, rates and service agreements.</span>
+                    </li>
+                    <li>
+                        <strong>03 Execute</strong>
+                        <span>Manage the transition across warehouse operations, inventory and service continuity.</span>
+                    </li>
+                </ol>
                 <div class="flagship-stats">
                     <div><strong>1,000+</strong><span>SKUs managed</span></div>
                     <div><strong>~60</strong><span>Peak containers a month</span></div>
@@ -139,30 +170,67 @@
             </div>
         </section>
 
+        <section class="journey" id="order-journey" aria-labelledby="journeyTitle">
+            <div class="journey-pin">
+                <div class="container">
+                    <p class="section-kicker">Operating path</p>
+                    <h2 id="journeyTitle">From supplier to customer.</h2>
+                    <p class="section-intro">An order moves through supplier, warehouse, 3PL and customer. The route advances as you scroll.</p>
+                    <div class="journey-stage" aria-hidden="true">
+                        <div class="journey-line"><i id="journeyProgress"></i></div>
+                        <div class="journey-parcel" id="journeyParcel"></div>
+                    </div>
+                    <ol class="journey-steps">
+                        <li data-stage="0">
+                            <strong>Supplier</strong>
+                            <span>China manufacturing partners and supply continuity.</span>
+                        </li>
+                        <li data-stage="1">
+                            <strong>Warehouse</strong>
+                            <span>1,000+ SKUs under active control.</span>
+                        </li>
+                        <li data-stage="2">
+                            <strong>3PL</strong>
+                            <span>About 60 peak containers a month.</span>
+                        </li>
+                        <li data-stage="3">
+                            <strong>Customer</strong>
+                            <span>Returns reduced from 12% to 4% by CBM.</span>
+                        </li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+
         <section class="section" id="supporting-impact">
             <div class="container">
                 <p class="section-kicker">Supporting results</p>
-                <h2>Measured operating improvement.</h2>
+                <h2>Results that matter.</h2>
                 <div class="impact-strip">
+                    <article class="impact-metric">
+                        <strong>30+ hrs / week</strong>
+                        <span>of manual work automated</span>
+                        <p>Estimated across 7 recurring workflows</p>
+                    </article>
                     <button type="button" class="case-trigger" data-case="quality" aria-haspopup="dialog">
                         <strong>12% to 4%</strong>
-                        <span>Returns by cubic volume</span>
-                        Supplier quality, packaging, handling and reverse logistics.
+                        <span>Returns by CBM</span>
+                        <p>Supplier quality, packaging and reverse logistics.</p>
                     </button>
                     <button type="button" class="case-trigger" data-case="manufacturing" aria-haspopup="dialog">
                         <strong>4% to 2%</strong>
-                        <span>U-bolt rejection rate</span>
-                        SPC, PFMEA, MSA and corrective action.
+                        <span>U-bolt rejection</span>
+                        <p>SPC, PFMEA, MSA and corrective action.</p>
                     </button>
                     <button type="button" class="case-trigger" data-case="complaints" aria-haspopup="dialog">
                         <strong>~10% to ~5%</strong>
-                        <span>Customer complaint rate</span>
-                        Manufacturing-quality controls and corrective action.
+                        <span>Complaint rate</span>
+                        <p>Manufacturing-quality controls and corrective action.</p>
                     </button>
                     <button type="button" class="case-trigger" data-case="eos" aria-haspopup="dialog">
                         <strong>18 KPIs</strong>
                         <span>Leadership scorecard</span>
-                        Structured operating accountability.
+                        <p>Structured operating accountability.</p>
                     </button>
                 </div>
             </div>
@@ -170,11 +238,11 @@
 
         <section class="section" id="selected-work">
             <div class="container">
-                <p class="section-kicker">Selected business transformations</p>
-                <h2>Work that changed how the operation ran.</h2>
-                <p class="section-intro">Supply chain, international suppliers, quality and operating rhythm, shown with the evidence behind each result.</p>
+                <p class="section-kicker">Selected work</p>
+                <h2>Selected business transformations.</h2>
+                <p class="section-intro">International suppliers, quality, operating rhythm and business systems, shown with the evidence behind each result.</p>
 
-                <article id="work-china" class="case-feature reveal case-trigger" data-case="china" tabindex="0" role="button" aria-haspopup="dialog">
+                <article id="work-china" class="case-feature reveal">
                     <div class="case-photos">
                         <img src="images/china/china-vivid-supplier-visit.webp" alt="Victor Akoyo during a supplier factory visit in China" width="800" height="600" loading="lazy">
                         <div class="case-photo-stack">
@@ -184,73 +252,66 @@
                     </div>
                     <div class="case-copy">
                         <p class="section-kicker">International supplier development · China · March 2025</p>
-                        <h3>Strengthening supplier continuity and manufacturing capability in China.</h3>
-                        <p>Worked directly with manufacturing partners in China to support supplier-continuity negotiations, assess established production operations and strengthen quality and process controls at an early-stage furniture factory.</p>
-                        <div class="tag-row">
-                            <span>International supplier engagement</span>
-                            <span>Manufacturing-process assessment</span>
-                            <span>Quality systems and 5S</span>
-                            <span>Supplier continuity</span>
-                        </div>
-                        <span>Open China case study</span>
+                        <h3>Strengthening supplier continuity and manufacturing capability in&nbsp;China.</h3>
+                        <p>Worked directly with manufacturing partners in China to support supplier-continuity negotiations, assess established production operations and strengthen quality and process controls.</p>
+                        <button class="case-photos-toggle" type="button" id="chinaPhotosToggle" aria-expanded="false">View 3 photographs</button>
+                        <button class="case-cta case-trigger" type="button" data-case="china" aria-haspopup="dialog">Read China case study</button>
                     </div>
                 </article>
 
                 <div class="case-grid">
-                    <article id="work-logistics" class="case-card reveal case-trigger" data-case="logistics" tabindex="0" role="button" aria-haspopup="dialog">
+                    <article id="work-quality" class="case-card reveal">
                         <div class="case-visual">
-                            <p class="section-kicker">Logistics transformation</p>
-                            <strong class="gallery-metric">GBP 520,000</strong>
-                        </div>
-                        <h3>How I redesigned logistics to save GBP 520k annually.</h3>
-                        <p>Warehouse, 3PL and final-mile redesign for a UK eCommerce operation, including provider negotiation and the transition to a more efficient logistics model.</p>
-                    </article>
-
-                    <article id="work-quality" class="case-card reveal case-trigger" data-case="quality" tabindex="0" role="button" aria-haspopup="dialog">
-                        <div class="case-visual">
-                            <p class="section-kicker">Quality improvement</p>
-                            <div class="returns-visual" aria-hidden="true"><i></i><i></i></div>
+                            <p class="section-kicker">Quality transformation</p>
+                            <strong class="gallery-metric">12% to 4%</strong>
+                            <span>Returns by cubic volume</span>
                         </div>
                         <h3>Reducing returns from 12% to 4% by volume.</h3>
                         <p>Supplier quality, packaging, handling, delivery and product changes reduced returns from about 12% to about 4% by CBM.</p>
+                        <button class="case-cta case-trigger" type="button" data-case="quality" aria-haspopup="dialog">Read quality case study</button>
                     </article>
 
-                    <article id="work-eos" class="case-card reveal case-trigger" data-case="eos" tabindex="0" role="button" aria-haspopup="dialog">
+                    <article id="work-eos" class="case-card reveal">
                         <div class="case-visual">
-                            <p class="section-kicker">Business operations</p>
-                            <div class="flow-visual"><span>Priorities</span><span>Scorecard</span><span>Follow-through</span></div>
+                            <p class="section-kicker">EOS leadership</p>
+                            <strong class="gallery-metric">18 KPIs</strong>
+                            <span>Leadership scorecard</span>
                         </div>
                         <h3>Turning leadership priorities into accountable execution.</h3>
                         <p>EOS Integrator ownership across meeting cadence, Rocks, the 18-KPI leadership scorecard, accountability and issue follow-through.</p>
+                        <button class="case-cta case-trigger" type="button" data-case="eos" aria-haspopup="dialog">Read EOS case study</button>
                     </article>
 
-                    <article id="work-dtc" class="case-card reveal case-trigger" data-case="dtc" tabindex="0" role="button" aria-haspopup="dialog">
+                    <article id="work-dtc" class="case-card reveal">
                         <div class="case-visual">
-                            <p class="section-kicker">Retail and DTC</p>
-                            <div class="flow-visual"><span>Shopify</span><span>SKUs</span><span>Warehouse</span><span>Retail</span></div>
+                            <p class="section-kicker">Retail inventory</p>
+                            <strong class="gallery-metric">Connected inventory</strong>
+                            <span>Shopify, warehouse and retail channels</span>
                         </div>
                         <h3>Connecting inventory across retail and DTC channels.</h3>
                         <p>Mapped SKUs and synced Shopify inventory to the warehouse for a subscription DTC brand, alongside multichannel retail operations.</p>
+                        <button class="case-cta case-trigger" type="button" data-case="dtc" aria-haspopup="dialog">Read inventory case study</button>
                     </article>
 
-                    <article id="work-sharepoint" class="case-card reveal case-trigger" data-case="sharepoint" tabindex="0" role="button" aria-haspopup="dialog">
+                    <article id="work-sharepoint" class="case-card reveal">
                         <div class="case-visual">
-                            <p class="section-kicker">Operational systems</p>
-                            <div class="flow-visual"><span>Register</span><span>Monday</span><span>Controls</span><span>Decisions</span></div>
+                            <p class="section-kicker">Business systems</p>
+                            <strong class="gallery-metric">Central operating system</strong>
+                            <span>Register, reporting and decisions</span>
                         </div>
                         <h3>Building a central system for business execution.</h3>
-                        <p>SharePoint, Power Automate and Microsoft Forms for the project register, weekly reporting, Monday meeting cadence, finance controls, dashboards and a decision log.</p>
+                        <p>SharePoint, Power Automate and Microsoft Forms for the project register, weekly reporting, Monday meeting cadence, finance controls and a decision log.</p>
+                        <button class="case-cta case-trigger" type="button" data-case="sharepoint" aria-haspopup="dialog">Read business systems case study</button>
                     </article>
                 </div>
             </div>
         </section>
 
-        <section class="section" id="automation">
+        <section class="section section-dark" id="automation">
             <div class="container">
                 <p class="section-kicker">Operations and automation showcase</p>
                 <h2>Automation that solves real business problems.</h2>
                 <p class="section-intro showcase-intro">See how I turn operational bottlenecks into practical, controlled systems that reduce manual work, improve visibility and support better decisions.</p>
-                <p><a href="#showcaseGrid">Watch project demos</a></p>
 
                 <div id="showcaseFeatured" hidden></div>
                 <div id="showcaseGrid" class="showcase-grid showcase-gallery">
@@ -262,18 +323,14 @@
                             <a class="lite-youtube-fallback" href="https://www.youtube.com/watch?v=8SFpYiB48Cw" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
                         </div>
                         <div class="showcase-card-copy">
-                            <p class="section-kicker">Finance operations</p>
-                            <h3>AI Does My Invoicing</h3>
-                            <p class="gallery-metric">About 5 hours saved a week, fewer billing errors and no duplicate invoices.</p>
-                            <dl class="showcase-details">
-                                <div><dt>Problem</dt><dd>Invoices were keyed by hand from work orders and customer POs spread across two inboxes, which risked billing errors, duplicate invoices and late payment.</dd></div>
-                                <div><dt>Solution</dt><dd>When a work order moves to shipping in Trello, an n8n workflow finds the customer's PO in Gmail, Gemini AI reads it, and fixed business rules validate the customer, products, agreed prices and duplicates, then a draft invoice is created in Xero with the PO attached for human approval.</dd></div>
-                            </dl>
-                            <div class="showcase-tools"><span>Trello</span><span>Gmail</span><span>n8n</span><span>Gemini</span><span>Xero</span><span>Google Drive</span></div>
+                            <p class="section-kicker">Finance automation</p>
+                            <h3>Purchase order to draft invoice</h3>
+                            <p class="gallery-metric">About 5 hours saved a week</p>
+                            <p class="gallery-summary">Prepares validated Xero draft invoices from Trello work orders and customer purchase orders, checking agreed prices and duplicates, then holding each draft for human approval.</p>
+                            <div class="showcase-tools"><span>n8n</span><span>Gemini</span><span>Xero</span><span>Trello</span></div>
                             <div class="showcase-links">
                                 <a href="https://www.youtube.com/watch?v=8SFpYiB48Cw" target="_blank" rel="noopener noreferrer">Watch walkthrough</a>
-                                <a href="#automation-invoicing">Read case study</a>
-                                <a href="https://github.com/vicakoyo/victor-ai-automation/tree/main/projects/07-trello-xero-draft-invoicing" target="_blank" rel="noopener noreferrer">View invoicing case study</a>
+                                <a href="https://github.com/vicakoyo/victor-ai-automation/tree/main/projects/07-trello-xero-draft-invoicing" target="_blank" rel="noopener noreferrer">Case study</a>
                             </div>
                         </div>
                     </article>
@@ -286,20 +343,43 @@
                             <a class="lite-youtube-fallback" href="https://www.youtube.com/watch?v=32KoNQftmXk" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
                         </div>
                         <div class="showcase-card-copy">
-                            <p class="section-kicker">Financial reconciliation</p>
-                            <h3>3 Systems, 1 Answer</h3>
-                            <p class="gallery-metric">For 200 orders about 10 hours of manual comparison becomes about 2 hours of focused review, saving about 8 hours per reconciliation.</p>
-                            <dl class="showcase-details">
-                                <div><dt>Problem</dt><dd>Sales reports, paid orders and invoices lived in three separate systems, so reconciling them by hand took hours, especially for historical orders.</dd></div>
-                                <div><dt>Solution</dt><dd>An authorised user picks a sales report in Google Drive, and n8n pulls paid orders from Trello and invoices from Xero (read-only, no ledger changes), compares all three and sorts every order into ready to invoice, already invoiced, or exceptions, saving an Excel exceptions report.</dd></div>
-                            </dl>
-                            <div class="showcase-tools"><span>n8n</span><span>Google Drive</span><span>Trello</span><span>Xero</span><span>Excel</span></div>
+                            <p class="section-kicker">Financial controls</p>
+                            <h3>Three-system financial reconciliation</h3>
+                            <p class="gallery-metric">About 8 hours saved per reconciliation</p>
+                            <p class="gallery-summary">Reconciles sales reports, paid orders and Xero invoices across 200 orders, then produces an Excel report of matched records and exceptions for focused review by the team.</p>
+                            <div class="showcase-tools"><span>n8n</span><span>Trello</span><span>Xero</span><span>Excel</span></div>
                             <div class="showcase-links">
                                 <a href="https://www.youtube.com/watch?v=32KoNQftmXk" target="_blank" rel="noopener noreferrer">Watch walkthrough</a>
+                                <button class="case-cta gallery-details-toggle" type="button" aria-expanded="false" aria-controls="threeSystemsDetails">Case study</button>
+                            </div>
+                            <div class="gallery-details" id="threeSystemsDetails" hidden>
+                                <p>Sales reports, paid orders and invoices lived in three separate systems. An authorised user selects a sales report, and the workflow compares paid orders and invoices, then writes an exceptions report. Ledger changes stay out of scope.</p>
                             </div>
                         </div>
                     </article>
                 </div>
+
+                <section class="control-tower" id="control-tower" aria-labelledby="controlTowerTitle">
+                    <p class="section-kicker">Interactive portfolio demo</p>
+                    <h3 id="controlTowerTitle">Operations Control Tower</h3>
+                    <p class="sample-badge">Sample data</p>
+                    <p>Select an operational scenario to see how data, automation and a human decision work together. This is an illustrative prototype, not a live connection to employer systems.</p>
+                    <div class="tower-tabs" role="tablist" aria-label="Sample operational scenarios">
+                        <button type="button" role="tab" id="tower-tab-inventory" aria-selected="true" aria-controls="tower-panel" data-scenario="inventory">Inventory</button>
+                        <button type="button" role="tab" id="tower-tab-retail" aria-selected="false" aria-controls="tower-panel" data-scenario="retail">Retail</button>
+                        <button type="button" role="tab" id="tower-tab-invoicing" aria-selected="false" aria-controls="tower-panel" data-scenario="invoicing">Invoicing</button>
+                    </div>
+                    <div class="tower-panel" id="tower-panel" role="tabpanel" aria-labelledby="tower-tab-inventory">
+                        <p class="tower-kicker">Exception detected</p>
+                        <h4 id="towerTitle">Projected stock cover below target</h4>
+                        <ol class="tower-steps">
+                            <li><strong>Data</strong><span id="towerData">Sample inventory and demand figures</span></li>
+                            <li><strong>Analysis</strong><span id="towerAnalysis">Review demand, inbound shipments and supplier lead times.</span></li>
+                            <li><strong>Human decision</strong><span id="towerDecision">Confirm replenishment or reallocate available stock.</span></li>
+                            <li><strong>Outcome</strong><span id="towerOutcome">Stock availability returns to the sample target.</span></li>
+                        </ol>
+                    </div>
+                </section>
 
                 <div class="project-library" id="projectLibrary">
                     <article class="project-card reveal case-trigger" id="automation-command" data-case="commandCenter" tabindex="0" role="button" aria-haspopup="dialog">
@@ -309,11 +389,6 @@
                     <article class="project-card reveal case-trigger" data-case="aiOperations" tabindex="0" role="button" aria-haspopup="dialog">
                         <h3>AI-assisted supply chain operations</h3>
                         <p>Human-in-the-loop Grok / Grok Bot, Claude and ChatGPT workflows for retail and 3PL coordination, with review before action.</p>
-                    </article>
-                    <article class="project-card reveal" id="automation-invoicing">
-                        <h3>Trello to Xero draft invoicing</h3>
-                        <p>Connects Trello work orders to purchase-order correspondence and prepares Xero draft invoices with validation and duplicate checks. Approval stays manual.</p>
-                        <a href="https://github.com/vicakoyo/victor-ai-automation/tree/main/projects/07-trello-xero-draft-invoicing" target="_blank" rel="noopener noreferrer">View case study</a>
                     </article>
                     <article class="project-card" hidden>
                         <h3>Grok Bot Operations</h3>
@@ -357,36 +432,15 @@
 
         <section class="section" id="expertise">
             <div class="container">
-                <p class="section-kicker">Leadership and operating capabilities</p>
-                <h2>How I lead and improve operations.</h2>
-                <p class="section-intro">I connect strategy with execution by building the teams, processes, controls and systems that make performance repeatable.</p>
-                <div class="lead-grid">
-                    <article class="lead-card reveal">
-                        <h3>Build accountable teams</h3>
-                        <p>Establish clear ownership, operating rhythms, performance reviews and escalation processes so teams know what matters and deliver consistently.</p>
-                    </article>
-                    <article class="lead-card reveal">
-                        <h3>Strengthen supply chain performance</h3>
-                        <p>Improve forecasting, inventory availability, supplier reliability, fulfilment and logistics economics while balancing service, cost and working capital.</p>
-                    </article>
-                    <article class="lead-card reveal">
-                        <h3>Improve commercial and operational outcomes</h3>
-                        <p>Use data, root-cause analysis and process redesign to reduce waste, improve quality, control costs and strengthen customer experience.</p>
-                    </article>
-                    <article class="lead-card reveal">
-                        <h3>Scale execution with intelligent systems</h3>
-                        <p>Design AI-assisted workflows, dashboards and automation that reduce repetitive work, improve visibility and preserve human accountability.</p>
-                    </article>
-                </div>
                 <div class="framework reveal" id="operatingFramework">
                     <p class="eyebrow">My operating approach</p>
-                    <h3>Operations leads. AI supports.</h3>
-                    <p>Technology accelerates the operating cycle. People retain ownership of decisions and outcomes.</p>
+                    <h2>Operations leads. AI supports.</h2>
+                    <p>I connect people, processes and systems to measurable business outcomes. Technology accelerates the operating cycle. People retain ownership of decisions.</p>
                     <div class="framework-steps">
-                        <article><strong>01 Teams</strong><span>Clear ownership and operating rhythm.</span></article>
-                        <article><strong>02 Supply chain</strong><span>Service, cost and supplier reliability.</span></article>
-                        <article><strong>03 Outcomes</strong><span>Quality, cost and customer experience.</span></article>
-                        <article><strong>04 Systems</strong><span>Automation with human accountability.</span></article>
+                        <article><strong>People</strong><span>Ownership, coaching and accountability, including a 10-person customer service team.</span></article>
+                        <article><strong>Processes</strong><span>Reliable execution and supply chain performance.</span></article>
+                        <article><strong>Performance</strong><span>Cost, quality, service and commercial outcomes.</span></article>
+                        <article><strong>Systems</strong><span>Automation, visibility and decision support.</span></article>
                     </div>
                 </div>
             </div>
@@ -395,19 +449,15 @@
         <section class="section" id="experience">
             <div class="container">
                 <p class="section-kicker">Career experience</p>
-                <h2>From engineering quality to operating leadership.</h2>
+                <h2>From engineering to operations leadership.</h2>
                 <div class="timeline">
                     <article class="timeline-item reveal">
                         <div class="timeline-date">Sep 2026 to Present</div>
                         <div class="timeline-content">
                             <h3>Supply Chain &amp; Operations Manager</h3>
                             <h4><a class="employer-link" href="https://www.theadventurechallenge.com" target="_blank" rel="noopener noreferrer">The Adventure Challenge</a></h4>
-                            <p>US omnichannel supply chain across Walmart, Target, Amazon FBA and Shopify, including supplier coordination, retail deductions and 3PL fulfilment.</p>
-                            <div class="evidence-row">
-                                <div><strong>99.91%</strong><span>90-day combined ShipBob on-time performance</span></div>
-                                <div><strong>4</strong><span>Sales channels: Walmart, Target, Amazon FBA and Shopify</span></div>
-                                <div><strong>2</strong><span>Operating dashboards built for supply chain and customer service</span></div>
-                            </div>
+                            <p>US omnichannel operations across Walmart, Target, Amazon FBA and Shopify.</p>
+                            <p class="timeline-meta">4 sales channels · 2 dashboards · 99.91% ShipBob on-time performance</p>
                         </div>
                     </article>
 
@@ -415,56 +465,34 @@
                         <div class="timeline-date">Dec 2022 to Aug 2026</div>
                         <div class="timeline-content">
                             <h3><a class="employer-link" href="https://www.optimiseoutsourcing.co.uk/" target="_blank" rel="noopener noreferrer">Optimise Outsourcing</a></h3>
-                            <p>Career progression across Rattan Direct and the Optimise Core Team.</p>
                             <div class="role-block">
                                 <h4>Operations Manager &amp; EOS Integrator</h4>
-                                <p>Oct 2025 to Aug 2026. Led cross-functional business operations and EOS execution, connecting leadership priorities with KPI governance, finance administration and operational accountability.</p>
-                                <div class="evidence-row">
-                                    <div><strong>18</strong><span>Leadership scorecard KPIs</span></div>
-                                    <div><strong>EOS</strong><span>Level 10s, Rocks and accountability</span></div>
-                                    <div><strong>SOP</strong><span>Operating cadence and follow-through</span></div>
-                                </div>
+                                <p>Oct 2025 to Aug 2026. Leadership scorecards, operating cadence and cross-functional accountability.</p>
+                                <p class="timeline-meta">18 KPIs · EOS execution</p>
                             </div>
                             <div class="role-block">
                                 <h4>Supply Chain, Quality &amp; Technical Manager, Rattan Direct</h4>
-                                <p>Nov 2023 to Feb 2026. Led international supply chain, quality and technical operations across China-based suppliers, UK logistics, inventory and customer service.</p>
-                                <div class="evidence-row">
-                                    <div><strong>GBP 520k</strong><span>Annual logistics savings</span></div>
-                                    <div><strong>1,000+</strong><span>SKUs</span></div>
-                                    <div><strong>10</strong><span>Customer service team members</span></div>
-                                </div>
+                                <p>Nov 2023 to Feb 2026. International supply chain, UK logistics, China-based suppliers and a 10-person customer service team.</p>
+                                <p class="timeline-meta">1,000+ SKUs · 10-person CS team</p>
                             </div>
                             <div class="role-block">
                                 <h4>Quality Assurance &amp; Technical Lead, Rattan Direct</h4>
-                                <p>Dec 2022 to Nov 2023. Led supplier quality, inspection, packaging, inbound quality and customer-quality escalations.</p>
+                                <p>Dec 2022 to Nov 2023. Supplier quality, inspection, packaging and customer-quality escalations.</p>
                             </div>
                         </div>
                     </article>
 
-                    <article class="timeline-item reveal">
-                        <div class="timeline-date">2021 to 2022</div>
+                    <article class="timeline-item timeline-item-compact reveal">
+                        <div class="timeline-date">2018 to 2022</div>
                         <div class="timeline-content">
-                            <h3>Quality Team Lead</h3>
-                            <h4><a class="employer-link" href="https://www.tileandcarpet.co.ke/" target="_blank" rel="noopener noreferrer">Tile &amp; Carpet Centre</a></h4>
-                            <p>Manufacturing-quality controls and complaint improvement, reducing customer complaints from approximately 10% to 5% while maintaining KEBS audit compliance.</p>
-                        </div>
-                    </article>
-
-                    <article class="timeline-item reveal">
-                        <div class="timeline-date">2020 to 2021</div>
-                        <div class="timeline-content">
-                            <h3>Quality Control Engineer</h3>
-                            <h4><a class="employer-link" href="https://www.autosprings.net/" target="_blank" rel="noopener noreferrer">Auto Springs East Africa PLC</a></h4>
-                            <p>Automotive manufacturing quality using SPC, PFMEA, MSA and corrective action, including reduction of U-bolt rejection from approximately 4% to 2%.</p>
-                        </div>
-                    </article>
-
-                    <article class="timeline-item reveal">
-                        <div class="timeline-date">2018 to 2020</div>
-                        <div class="timeline-content">
-                            <h3>Electrical Engineer</h3>
-                            <h4><a class="employer-link" href="https://www.ccbagroup.com/" target="_blank" rel="noopener noreferrer">Coca-Cola Beverages Africa</a></h4>
-                            <p>FMCG production engineering, maintenance, utilities, SAP PM and specialist-vendor overhaul coordination.</p>
+                            <h3>Engineering, quality and technical leadership</h3>
+                            <p>Quality Team Lead at Tile &amp; Carpet Centre, Quality Control Engineer at Auto Springs East Africa PLC, and Electrical Engineer at Coca-Cola Beverages Africa.</p>
+                            <button class="case-cta" type="button" id="earlierExperienceToggle" aria-expanded="false" aria-controls="earlierExperience">Expand earlier experience</button>
+                            <div id="earlierExperience" hidden>
+                                <p>Tile &amp; Carpet Centre, 2021 to 2022: manufacturing-quality controls and complaint improvement, reducing customer complaints from approximately 10% to 5% while maintaining KEBS audit compliance.</p>
+                                <p>Auto Springs East Africa PLC, 2020 to 2021: automotive manufacturing quality using SPC, PFMEA, MSA and corrective action, including reduction of U-bolt rejection from approximately 4% to 2%.</p>
+                                <p>Coca-Cola Beverages Africa, 2018 to 2020: FMCG production engineering, maintenance, utilities, SAP PM and specialist-vendor overhaul coordination.</p>
+                            </div>
                         </div>
                     </article>
                 </div>
@@ -474,7 +502,7 @@
         <section class="section" id="technology">
             <div class="container">
                 <p class="section-kicker">Systems, education and credentials</p>
-                <h2>The systems behind the operating work.</h2>
+                <h2>Systems and technology.</h2>
                 <div class="systems-grid">
                     <article class="system-card reveal">
                         <h3>Commerce and fulfilment</h3>
@@ -510,27 +538,36 @@
                     <article class="credential-card reveal">
                         <p class="section-kicker">Certifications</p>
                         <h3>Operations, service and quality</h3>
-                        <p>ITIL 4, Scrum, ISO 9001 Internal Auditor.</p>
+                        <p>ITIL 4, Scrum.</p>
                     </article>
                 </div>
             </div>
         </section>
 
         <section class="contact-section" id="contact">
-            <div class="container">
-                <p class="eyebrow">Open to opportunities</p>
-                <h2>Let us build stronger operations together.</h2>
-                <p>I am interested in leadership opportunities across operations, supply chain and business transformation, where I can improve execution, strengthen performance and build systems that scale.</p>
-                <div class="contact-actions">
-                    <a class="button button-primary" href="mailto:vicakoyo2@gmail.com">Discuss an opportunity</a>
-                    <a class="button button-secondary" href="https://www.linkedin.com/in/victorakoyo/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-                    <a class="button button-secondary" href="https://wa.me/254797590490" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+            <div class="container contact-layout">
+                <div>
+                    <p class="eyebrow">Open to opportunities</p>
+                    <h2>Let's discuss your next operational challenge.</h2>
+                    <p>I help businesses strengthen execution, improve supply chain performance and build scalable operating systems.</p>
+                    <div class="contact-actions">
+                        <a class="button button-primary" href="mailto:vicakoyo2@gmail.com">Discuss an opportunity</a>
+                        <a class="button button-secondary" href="Victor_Akoyo_Master_Operations_Supply_Chain_Quality_Technology_CV.pdf" target="_blank" rel="noopener noreferrer">View CV</a>
+                    </div>
+                    <p class="contact-note">
+                        <a href="mailto:vicakoyo2@gmail.com">vicakoyo2@gmail.com</a>
+                        <button class="copy-email" type="button" id="copyEmail">Copy</button>
+                    </p>
+                    <p class="contact-secondary">
+                        <a href="https://www.linkedin.com/in/victorakoyo/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                        <a href="https://wa.me/254797590490" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+                    </p>
                 </div>
-                <p class="contact-note">
-                    Based in Nairobi, Kenya.
-                    <a href="mailto:vicakoyo2@gmail.com">vicakoyo2@gmail.com</a>
-                    <button class="copy-email" type="button" id="copyEmail">Copy</button>
-                </p>
+                <div class="contact-aside">
+                    <p><strong>Leadership opportunities</strong><span>Head of Operations, Supply Chain and Operations, Business Operations</span></p>
+                    <p><strong>Business transformation</strong><span>Process improvement, operational systems, intelligent automation</span></p>
+                    <p><strong>Based in Nairobi, Kenya</strong><span>UTC+3, with UK, European and US collaboration</span></p>
+                </div>
             </div>
         </section>
     </main>
@@ -566,8 +603,8 @@
         </section>
     </div>
 
-    <script src="assets/vendor/lite-youtube.js?v=20261231-2"></script>
-    <script src="assets/showcase-videos.js?v=20261231-5"></script>
-    <script src="script.js?v=20261231-5"></script>
+    <script src="assets/vendor/lite-youtube.js?v=20261231-10"></script>
+    <script src="assets/showcase-videos.js?v=20261231-10"></script>
+    <script src="script.js?v=20261231-10"></script>
 </body>
 </html>
