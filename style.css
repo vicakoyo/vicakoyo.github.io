@@ -2561,6 +2561,17 @@ a {
 .showcase-featured-media,
 .showcase-card-media {
 
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 8px;
+}
+
+
+.showcase-featured-media lite-youtube,
+.showcase-card-media lite-youtube {
+
     overflow: hidden;
 
     border-radius: 13px;
@@ -2721,11 +2732,18 @@ a {
     display: grid;
 
     grid-template-columns:
-        repeat(3, 1fr);
+        repeat(2, minmax(0, 1fr));
 
     gap: 16px;
 
     margin-bottom: 28px;
+}
+
+
+.showcase-grid > :only-child,
+.showcase-grid > :last-child:nth-child(odd) {
+
+    grid-column: 1 / -1;
 }
 
 
@@ -2736,6 +2754,8 @@ a {
     flex-direction: column;
 
     overflow: hidden;
+
+    padding: 16px;
 
     border:
         1px solid var(--teal-border);
@@ -2760,7 +2780,7 @@ a {
 
 
 .showcase-card-copy {
-    padding: 18px 18px 20px;
+    padding: 16px 4px 8px;
 }
 
 
@@ -3961,7 +3981,7 @@ a {
 
     .showcase-grid {
         grid-template-columns:
-            repeat(2, 1fr);
+            repeat(2, minmax(0, 1fr));
     }
 
 
@@ -5079,7 +5099,8 @@ a {
     }
 
 
-    .showcase-featured {
+    .showcase-featured,
+    .showcase-card {
         padding: 12px;
     }
 

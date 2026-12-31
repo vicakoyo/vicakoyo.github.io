@@ -108,9 +108,9 @@ window.SHOWCASE_VIDEOS = [
                 '" alt="' + escapeHtml(video.videoTitle + " video thumbnail") +
                 '" width="1280" height="720" loading="' + loading +
                 '" decoding="async">' +
-                '<a class="lite-youtube-fallback" href="' + watchUrl +
-                '" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>' +
-            "</lite-youtube>"
+            "</lite-youtube>" +
+            '<a class="lite-youtube-fallback" href="' + watchUrl +
+            '" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>'
         );
 
     }
