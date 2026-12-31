@@ -104,7 +104,7 @@
                 YT_EMBED_ORIGIN +
                 "/embed/" +
                 encodeURIComponent(this.videoId) +
-                "?autoplay=1&playsinline=1&rel=0";
+                "?autoplay=1&playsinline=1&rel=0&cc_load_policy=0&cc_lang_pref=none&iv_load_policy=3";
 
             iframe.title =
                 this.getAttribute("playlabel") ||
