@@ -737,15 +737,15 @@ a {
 
     width: 100%;
 
-    max-width: 540px;
+    max-width: 560px;
 
     display: grid;
 
     grid-template-columns:
-        1.05fr
-        1.27fr
-        0.84fr
-        0.84fr;
+        1.08fr
+        1.38fr
+        0.78fr
+        0.78fr;
 
     gap: 8px;
 
@@ -2517,6 +2517,298 @@ a {
 
 
 /* =========================================================
+   OPERATIONS & AUTOMATION SHOWCASE
+========================================================= */
+
+.showcase-intro {
+
+    max-width: 720px;
+
+    margin:
+        -8px
+        0
+        28px;
+
+    font-size: 0.86rem;
+}
+
+
+.showcase-featured {
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1.15fr)
+        minmax(0, 0.85fr);
+
+    gap: 24px;
+
+    margin-bottom: 22px;
+
+    padding: 16px;
+
+    border:
+        1px solid var(--teal-border);
+
+    border-radius: 19px;
+
+    background: white;
+
+    box-shadow: var(--shadow);
+}
+
+
+.showcase-featured-media,
+.showcase-card-media {
+
+    overflow: hidden;
+
+    border-radius: 13px;
+
+    background: #0b283b;
+}
+
+
+.showcase-featured-copy,
+.showcase-card-copy {
+
+    display: flex;
+
+    flex-direction: column;
+}
+
+
+.showcase-kicker {
+
+    margin: 0;
+
+    color: var(--teal-dark);
+
+    font-size: 0.61rem;
+
+    font-weight: 800;
+
+    letter-spacing: 0.08em;
+
+    text-transform: uppercase;
+}
+
+
+.showcase-featured h3,
+.showcase-card h3 {
+
+    margin:
+        10px
+        0
+        14px;
+
+    color: var(--navy);
+
+    line-height: 1.28;
+}
+
+
+.showcase-featured h3 {
+    font-size: 1.28rem;
+}
+
+
+.showcase-card h3 {
+    font-size: 1.02rem;
+}
+
+
+.showcase-details {
+
+    margin: 0;
+}
+
+
+.showcase-details > div + div {
+    margin-top: 10px;
+}
+
+
+.showcase-details dt {
+
+    color: var(--blue);
+
+    font-size: 0.59rem;
+
+    font-weight: 800;
+
+    letter-spacing: 0.06em;
+
+    text-transform: uppercase;
+}
+
+
+.showcase-details dd {
+
+    margin:
+        3px
+        0
+        0;
+
+    font-size: 0.77rem;
+}
+
+
+.showcase-tools {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 6px;
+
+    margin-top: 16px;
+}
+
+
+.showcase-tools span {
+
+    padding:
+        5px
+        9px;
+
+    border:
+        1px solid var(--teal-border);
+
+    border-radius: 999px;
+
+    color: var(--teal-dark);
+
+    background: var(--soft-teal);
+
+    font-size: 0.58rem;
+
+    font-weight: 670;
+}
+
+
+.showcase-links {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 12px;
+
+    margin-top: auto;
+
+    padding-top: 16px;
+}
+
+
+.showcase-links a {
+
+    color: var(--teal-dark);
+
+    font-size: 0.67rem;
+
+    font-weight: 740;
+}
+
+
+.showcase-links a:hover {
+    color: var(--teal);
+}
+
+
+.showcase-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 16px;
+
+    margin-bottom: 28px;
+}
+
+
+.showcase-card {
+
+    display: flex;
+
+    flex-direction: column;
+
+    overflow: hidden;
+
+    border:
+        1px solid var(--teal-border);
+
+    border-radius: 18px;
+
+    background: white;
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+
+.showcase-card:hover {
+
+    transform:
+        translateY(-4px);
+
+    box-shadow: var(--shadow);
+}
+
+
+.showcase-card-copy {
+    padding: 18px 18px 20px;
+}
+
+
+.showcase-cases-heading {
+
+    margin:
+        8px
+        0
+        22px;
+}
+
+
+.showcase-cases-heading h3 {
+
+    margin: 0;
+
+    color: var(--navy);
+
+    font-size: 1.12rem;
+}
+
+
+.showcase-cases-heading p {
+
+    margin:
+        6px
+        0
+        0;
+
+    font-size: 0.8rem;
+}
+
+
+#automation,
+#showcase-ai-invoicing,
+#showcase-three-systems,
+#automation-invoicing {
+
+    scroll-margin-top: 94px;
+}
+
+
+.automation-card a + a {
+    margin-top: 8px;
+}
+
+
+/* =========================================================
    EXPERIENCE TIMELINE
 ========================================================= */
 
@@ -3662,6 +3954,17 @@ a {
     }
 
 
+    .showcase-featured {
+        grid-template-columns: 1fr;
+    }
+
+
+    .showcase-grid {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+
     .contact-grid {
         grid-template-columns: 1fr;
     }
@@ -4768,6 +5071,16 @@ a {
         flex-direction: column;
 
         align-items: flex-start;
+    }
+
+
+    .showcase-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .showcase-featured {
+        padding: 12px;
     }
 
 
