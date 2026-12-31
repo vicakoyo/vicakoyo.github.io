@@ -164,33 +164,46 @@ window.SHOWCASE_VIDEOS = [
     }
 
 
-    function renderFeatured(video) {
+    function galleryMarkup(video) {
 
-        return (
-            '<article class="showcase-featured reveal" id="showcase-' +
-            escapeHtml(video.id) + '">' +
-                '<div class="showcase-featured-media">' +
-                    playerMarkup(video, "lazy") +
-                "</div>" +
-                '<div class="showcase-featured-copy">' +
-                    detailsMarkup(video) +
-                "</div>" +
-            "</article>"
+        const links = [];
+
+        links.push(
+            '<a href="' + youtubeWatchUrl(video.youtubeId) +
+            '" target="_blank" rel="noopener noreferrer">Watch walkthrough</a>'
         );
 
-    }
+        if (video.localCaseHref) {
+            links.push(
+                '<a href="' + escapeHtml(video.localCaseHref) + '">Read case study</a>'
+            );
+        }
 
-
-    function renderCard(video) {
+        if (video.caseStudyHref) {
+            links.push(
+                '<a href="' + escapeHtml(video.caseStudyHref) +
+                '" target="_blank" rel="noopener noreferrer">' +
+                escapeHtml(video.caseStudyLabel || "Read case study") +
+                "</a>"
+            );
+        }
 
         return (
-            '<article class="showcase-card reveal" id="showcase-' +
+            '<article class="showcase-card gallery-card reveal" id="showcase-' +
             escapeHtml(video.id) + '">' +
-                '<div class="showcase-card-media">' +
+                '<div class="showcase-card-media gallery-media">' +
                     playerMarkup(video, "lazy") +
                 "</div>" +
                 '<div class="showcase-card-copy">' +
-                    detailsMarkup(video) +
+                    '<p class="section-kicker">' + escapeHtml(video.videoTitle) + "</p>" +
+                    "<h3>" + escapeHtml(video.title) + "</h3>" +
+                    '<p class="gallery-metric">' + escapeHtml(video.impact) + "</p>" +
+                    '<dl class="showcase-details">' +
+                        "<div><dt>Problem</dt><dd>" + escapeHtml(video.problem) + "</dd></div>" +
+                        "<div><dt>Solution</dt><dd>" + escapeHtml(video.solution) + "</dd></div>" +
+                    "</dl>" +
+                    '<div class="showcase-tools">' + toolsMarkup(video.tools) + "</div>" +
+                    '<div class="showcase-links gallery-links">' + links.join("") + "</div>" +
                 "</div>" +
             "</article>"
         );
@@ -212,7 +225,7 @@ window.SHOWCASE_VIDEOS = [
 
     const rest = videos.filter(video => video !== featured);
 
-    featuredRoot.innerHTML = renderFeatured(featured);
-    gridRoot.innerHTML = rest.map(renderCard).join("");
+    featuredRoot.innerHTML = "";
+    gridRoot.innerHTML = videos.map(galleryMarkup).join("");
 
 })();
