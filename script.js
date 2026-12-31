@@ -2451,3 +2451,92 @@ window.addEventListener(
 
     }
 );
+
+
+/* =========================================================
+   PORTFOLIO V3 INTERACTIONS
+========================================================= */
+
+const expandProjects = document.getElementById("expandProjects");
+const projectLibrary = document.getElementById("projectLibrary");
+
+if (expandProjects && projectLibrary) {
+
+    expandProjects.addEventListener("click", () => {
+
+        const expanded = expandProjects.getAttribute("aria-expanded") === "true";
+
+        projectLibrary.querySelectorAll(".project-card").forEach(card => {
+            card.hidden = expanded ? card.dataset.extra === "true" : false;
+        });
+
+        if (!expanded) {
+            projectLibrary.querySelectorAll(".project-card").forEach((card, index) => {
+                if (index > 2) {
+                    card.dataset.extra = "true";
+                }
+            });
+        }
+
+        expandProjects.setAttribute("aria-expanded", String(!expanded));
+        expandProjects.textContent = expanded
+            ? "Explore all automation projects"
+            : "Show fewer projects";
+
+    });
+
+}
+
+
+const copyEmail = document.getElementById("copyEmail");
+
+if (copyEmail) {
+
+    copyEmail.addEventListener("click", async () => {
+
+        try {
+            await navigator.clipboard.writeText("vicakoyo2@gmail.com");
+            copyEmail.textContent = "Copied";
+        } catch (error) {
+            copyEmail.textContent = "Copy failed";
+        }
+
+    });
+
+}
+
+
+const operatingFramework = document.getElementById("operatingFramework");
+
+if (operatingFramework) {
+
+    if (reducedMotion || !("IntersectionObserver" in window)) {
+        operatingFramework.classList.add("is-visible");
+    } else {
+        operatingFramework.classList.add("is-armed");
+        const frameworkObserver = new IntersectionObserver(entries => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    operatingFramework.classList.add("is-visible");
+                    frameworkObserver.disconnect();
+                }
+            });
+        }, { threshold: 0.35 });
+
+        frameworkObserver.observe(operatingFramework);
+    }
+
+}
+
+
+if (mobileMenuButton) {
+
+    mobileMenuButton.addEventListener("click", () => {
+        const open = mobileMenuButton.getAttribute("aria-expanded") === "true";
+        mobileMenuButton.setAttribute(
+            "aria-label",
+            open ? "Close navigation menu" : "Open navigation menu"
+        );
+    });
+
+}

@@ -44,17 +44,19 @@ lite-youtube {
 
     background:
         transparent
-        url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 68 48'><path d='M66.52 7.74c-.78-2.93-2.49-5.41-5.42-6.19C55.79.13 34 0 34 0S12.21.13 6.9 1.55c-2.93.78-4.63 3.26-5.42 6.19C.06 13.05 0 24 0 24s.06 10.95 1.48 16.26c.78 2.93 2.49 5.41 5.42 6.19C12.21 47.87 34 48 34 48s21.79-.13 27.1-1.55c2.93-.78 4.64-3.26 5.42-6.19C67.94 34.95 68 24 68 24s-.06-10.95-1.48-16.26z' fill='%23c4302b'/><path d='M45 24 27 14v20' fill='white'/></svg>")
-        left 10px bottom 10px / 40px 28px
+        url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 68 48'><circle cx='34' cy='24' r='22' fill='%230F766E'/><path d='M28 14v20l18-10z' fill='white'/></svg>")
+        center / 68px 48px
         no-repeat;
 
     cursor: pointer;
+
+    transition: transform 180ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 
-.showcase-featured .lite-youtube-play {
+.lite-youtube-play:hover {
 
-    background-position: right 10px bottom 10px;
+    transform: scale(1.04);
 }
 
 
@@ -99,4 +101,9 @@ lite-youtube iframe {
     font-size: 0.68rem;
 
     font-weight: 700;
+}
+
+lite-youtube:defined + .lite-youtube-fallback {
+
+    display: none;
 }
