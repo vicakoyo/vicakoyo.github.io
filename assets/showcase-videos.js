@@ -29,17 +29,17 @@ window.SHOWCASE_VIDEOS = [
         featured: true,
         youtubeId: "8SFpYiB48Cw",
         videoTitle: "AI Does My Invoicing",
-        title: "Draft invoices prepared from work orders",
+        title: "Purchase order to draft invoice",
         thumbnail: "assets/thumbnails/ai-invoicing.webp",
         problem: "Invoices were keyed by hand from work orders and customer POs spread across two inboxes, which risked billing errors, duplicate invoices and late payment.",
         solution: "When a work order moves to shipping in Trello, an n8n workflow finds the customer's PO in Gmail, Gemini AI reads it, and fixed business rules validate the customer, products, agreed prices and duplicates, then a draft invoice is created in Xero with the PO attached for human approval.",
-        impact: "About 5 hours saved a week, fewer billing errors and no duplicate invoices.",
+        impact: "About 5 hours saved a week",
         tools: [
-            "Trello",
-            "Gmail",
             "n8n",
             "Gemini",
             "Xero",
+            "Trello",
+            "Gmail",
             "Google Drive"
         ],
         caseStudyHref: "https://github.com/vicakoyo/victor-ai-automation/tree/main/projects/07-trello-xero-draft-invoicing",
@@ -52,17 +52,17 @@ window.SHOWCASE_VIDEOS = [
         featured: false,
         youtubeId: "32KoNQftmXk",
         videoTitle: "3 Systems, 1 Answer",
-        title: "Sales, paid orders and invoices reconciled together",
+        title: "Three-system financial reconciliation",
         thumbnail: "assets/thumbnails/three-systems-one-answer.webp",
         problem: "Sales reports, paid orders and invoices lived in three separate systems, so reconciling them by hand took hours, especially for historical orders.",
         solution: "An authorised user picks a sales report in Google Drive, and n8n pulls paid orders from Trello and invoices from Xero (read-only, no ledger changes), compares all three and sorts every order into ready to invoice, already invoiced, or exceptions, saving an Excel exceptions report.",
-        impact: "For 200 orders about 10 hours of manual comparison becomes about 2 hours of focused review, saving about 8 hours per reconciliation.",
+        impact: "About 8 hours saved per reconciliation",
         tools: [
             "n8n",
-            "Google Drive",
             "Trello",
             "Xero",
-            "Excel"
+            "Excel",
+            "Google Drive"
         ]
     }
 
@@ -166,6 +166,11 @@ window.SHOWCASE_VIDEOS = [
 
     function galleryMarkup(video) {
 
+        const summaries = {
+            "ai-invoicing": "Prepares validated Xero draft invoices from Trello work orders and customer purchase orders, checking agreed prices and duplicates, then holding each draft for human approval.",
+            "three-systems": "Reconciles sales reports, paid orders and Xero invoices across 200 orders, then produces an Excel report of matched records and exceptions for focused review by the team."
+        };
+
         const links = [];
 
         links.push(
@@ -173,20 +178,23 @@ window.SHOWCASE_VIDEOS = [
             '" target="_blank" rel="noopener noreferrer">Watch walkthrough</a>'
         );
 
-        if (video.localCaseHref) {
-            links.push(
-                '<a href="' + escapeHtml(video.localCaseHref) + '">Read case study</a>'
-            );
-        }
-
         if (video.caseStudyHref) {
             links.push(
                 '<a href="' + escapeHtml(video.caseStudyHref) +
-                '" target="_blank" rel="noopener noreferrer">' +
-                escapeHtml(video.caseStudyLabel || "Read case study") +
-                "</a>"
+                '" target="_blank" rel="noopener noreferrer">Case study</a>'
+            );
+        } else {
+            links.push(
+                '<button class="case-cta gallery-details-toggle" type="button" aria-expanded="false" aria-controls="details-' +
+                escapeHtml(video.id) + '">Case study</button>'
             );
         }
+
+        const details = video.caseStudyHref ? "" : (
+            '<div class="gallery-details" id="details-' + escapeHtml(video.id) + '" hidden>' +
+                "<p>" + escapeHtml(video.solution) + "</p>" +
+            "</div>"
+        );
 
         return (
             '<article class="showcase-card gallery-card reveal" id="showcase-' +
@@ -198,12 +206,10 @@ window.SHOWCASE_VIDEOS = [
                     '<p class="section-kicker">' + escapeHtml(video.videoTitle) + "</p>" +
                     "<h3>" + escapeHtml(video.title) + "</h3>" +
                     '<p class="gallery-metric">' + escapeHtml(video.impact) + "</p>" +
-                    '<dl class="showcase-details">' +
-                        "<div><dt>Problem</dt><dd>" + escapeHtml(video.problem) + "</dd></div>" +
-                        "<div><dt>Solution</dt><dd>" + escapeHtml(video.solution) + "</dd></div>" +
-                    "</dl>" +
-                    '<div class="showcase-tools">' + toolsMarkup(video.tools) + "</div>" +
+                    '<p class="gallery-summary">' + escapeHtml(summaries[video.id] || video.solution) + "</p>" +
+                    '<div class="showcase-tools">' + toolsMarkup((video.tools || []).slice(0, 4)) + "</div>" +
                     '<div class="showcase-links gallery-links">' + links.join("") + "</div>" +
+                    details +
                 "</div>" +
             "</article>"
         );

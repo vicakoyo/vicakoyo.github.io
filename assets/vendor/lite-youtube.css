@@ -42,15 +42,51 @@ lite-youtube {
 
     padding: 0;
 
-    background:
-        transparent
-        url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 68 48'><circle cx='34' cy='24' r='22' fill='%230F766E'/><path d='M28 14v20l18-10z' fill='white'/></svg>")
-        center / 68px 48px
-        no-repeat;
+    background: transparent;
 
     cursor: pointer;
+}
 
-    transition: transform 180ms cubic-bezier(0.22, 1, 0.36, 1);
+.lite-youtube-play::before {
+
+    content: "";
+
+    position: absolute;
+
+    left: 50%;
+
+    top: 50%;
+
+    width: 58px;
+
+    height: 58px;
+
+    border-radius: 50%;
+
+    background: #0f766e;
+
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.28);
+
+    transform: translate(-50%, -50%);
+}
+
+.lite-youtube-play::after {
+
+    content: "";
+
+    position: absolute;
+
+    left: 50%;
+
+    top: 50%;
+
+    border-style: solid;
+
+    border-width: 9px 0 9px 16px;
+
+    border-color: transparent transparent transparent #ffffff;
+
+    transform: translate(-30%, -50%);
 }
 
 
