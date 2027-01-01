@@ -533,13 +533,55 @@ a:hover { color: var(--navy); }
     font-size: 1.08rem;
 }
 
+.flagship-cases {
+    background: #ffffff;
+}
+
+.flagship-cases > .container > h2 {
+    max-width: 22ch;
+}
+
 .flagship {
     background: #ffffff;
     color: var(--text);
-    padding: 88px 0;
+    padding: 36px 0 0;
 }
 
-.flagship h2 { color: var(--ink); max-width: 22ch; }
+.flagship + .flagship {
+    margin-top: 48px;
+    padding-top: 48px;
+    border-top: 1px solid var(--border);
+}
+
+.flagship h2,
+.flagship h3 {
+    color: var(--ink);
+    max-width: 24ch;
+    margin: 0;
+    font-family: Manrope, "Manrope Fallback", sans-serif;
+    font-size: clamp(1.7rem, 3vw, 2.45rem);
+    letter-spacing: -0.04em;
+    line-height: 1.12;
+}
+
+.eos-result {
+    margin: 8px 0 24px;
+    padding: 18px 20px;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    background: #f7f8fa;
+}
+
+.eos-result strong {
+    display: block;
+    margin-bottom: 6px;
+    color: var(--ink);
+}
+
+.eos-result p {
+    margin: 0;
+    max-width: 46rem;
+}
 
 .flagship-metric {
     margin: 24px 0 4px;
@@ -1629,6 +1671,7 @@ a:hover { color: var(--navy); }
     .hero h1 { font-size: clamp(2.25rem, 10vw, 2.6rem); max-width: none; line-height: 1.08; }
     .section h2,
     .flagship h2,
+    .flagship h3,
     .contact-section h2 { font-size: clamp(1.75rem, 7vw, 2rem); max-width: none; }
     .flagship-metric { font-size: clamp(2.4rem, 12vw, 3.4rem); }
 
@@ -1689,8 +1732,8 @@ a:hover { color: var(--navy); }
     .hero-proof em { font-size: 0.72rem; }
 
     .section,
-    .flagship,
     .contact-section { padding: 56px 0; }
+    .flagship { padding: 28px 0 0; }
 
     .case-copy,
     .case-card,
@@ -1725,6 +1768,7 @@ a:hover { color: var(--navy); }
     .hero-proof { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
     .flagship-stats { grid-template-columns: repeat(3, minmax(0, 1fr)); }
     .evidence-row { grid-template-columns: 1fr; }
+    .journey-steps { grid-template-columns: 1fr; }
 }
 
 /* Round 3 refinements */
@@ -1959,7 +2003,7 @@ a:hover { color: var(--navy); }
 
 .journey h2 {
     margin: 0;
-    max-width: 16ch;
+    max-width: 22ch;
     color: var(--ink);
     font-family: Manrope, "Manrope Fallback", sans-serif;
     font-size: clamp(1.9rem, 3.4vw, 2.85rem);
@@ -2021,7 +2065,7 @@ a:hover { color: var(--navy); }
 }
 
 @media (max-width: 900px) {
-    .journey-steps { grid-template-columns: 1fr; }
+    .journey-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 @media (max-width: 768px) {
@@ -2030,7 +2074,8 @@ a:hover { color: var(--navy); }
     .section,
     .flagship,
     .contact-section { padding: 22px 0; }
-    .flagship { padding: 26px 0; }
+    .flagship { padding: 22px 0 0; }
+    .flagship + .flagship { margin-top: 28px; padding-top: 28px; }
     .flagship-story { gap: 12px; margin: 8px 0 16px; }
     .flagship-story li { padding: 16px; }
     .flagship-story span { font-size: 16px; }
@@ -2381,7 +2426,7 @@ a:hover { color: var(--navy); }
     margin: 12px 0 0;
     padding: 0;
     list-style: none;
-    max-width: 28rem;
+    max-width: 34rem;
 }
 
 .hours-breakdown li {

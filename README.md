@@ -1,6 +1,6 @@
 # vicakoyo.github.io
 
-Professional portfolio of Victor Akoyo: Operations, Supply Chain, Quality and Process Improvement.
+Professional portfolio of Victor Akoyo: Operations and Business Operations, with supply chain, quality and automation as supporting proof.
 
 Live site: [https://victorakoyo.com/](https://victorakoyo.com/)
 
@@ -25,10 +25,10 @@ Video data lives in `assets/showcase-videos.js`. Matching cards are also written
 
 ### Supply chain automations
 
-- [Inventory Replenishment](https://youtu.be/R4180VkYsyI): turns a stocktake PDF into purchase recommendations after checking demand and open supplier orders.
+- [Inventory Replenishment](https://youtu.be/R4180VkYsyI): turns a stocktake PDF into replenishment recommendations after checking demand and open supplier orders.
 - [Shipping Preparation and QC Automation](https://youtu.be/_K2QF8WcXgE): catches address, customs and missing-detail errors before dispatch.
-- [Supplier PO Automation in n8n](https://youtu.be/Gfybxx-bgFQ): matches supplier purchasing to customer demand and links each purchase to the orders it covers.
-- [Shipping Document Automation in n8n](https://youtu.be/N_eBixLvy-c): matches emailed shipping documents to the exact purchase order and files them without duplicates.
+- [Supplier PO Automation in n8n](https://youtu.be/Gfybxx-bgFQ): demand-led order planning that links customer demand to replenishment orders and records which customer orders each plan covers.
+- [Shipping Document Automation in n8n](https://youtu.be/N_eBixLvy-c): matches emailed shipping documents to the exact order and files them without duplicates.
 
 ## Add a showcase video
 
