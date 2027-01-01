@@ -11,15 +11,6 @@
 
 
 /* =========================================================
-   MOTION PREFERENCE
-========================================================= */
-
-const reducedMotion = window.matchMedia(
-    "(prefers-reduced-motion: reduce)"
-).matches;
-
-
-/* =========================================================
    CURRENT YEAR
 ========================================================= */
 
@@ -822,10 +813,7 @@ let modalCloseTimer =
     null;
 
 
-const MODAL_TRANSITION_MS =
-    reducedMotion
-        ? 0
-        : 760;
+const MODAL_TRANSITION_MS = 0;
 
 
 /* =========================================================
