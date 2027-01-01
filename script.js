@@ -273,13 +273,13 @@ const caseStudyData = {
     logistics: {
 
         kicker:
-            "Supply Chain Transformation • Rattan Direct",
+            "Operations Cost Transformation • Rattan Direct",
 
         title:
-            "Restructuring warehousing and final-mile operations",
+            "Redesigning operations and delivering annual savings",
 
         summary:
-            "A commercial and operational transformation across warehousing, 3PL and final-mile delivery that materially changed the logistics cost base.",
+            "An operations cost transformation across warehousing, 3PL and final-mile delivery that materially changed the operating cost base.",
 
         problem:
             "Warehousing, storage, unloading, picking and delivery structures were creating significant cost and operational friction. The business needed a more efficient logistics model without losing service continuity.",
@@ -294,7 +294,7 @@ const caseStudyData = {
             "Rate-card and invoice analysis, 3PL commercial negotiation, SLA review against OTIF, picking accuracy, damage and response targets, warehouse capacity planning, transition governance, executive reporting and operational issue management.",
 
         result:
-            "~GBP 520K annual logistics savings",
+            "~GBP 520K annual savings",
 
         resultDetail:
             "Approximately GBP 400K in warehouse/3PL savings plus approximately GBP 120K in final-mile savings. The 95% OTIF, 90% picking accuracy, under 0.2% warehouse damage, 48-hour ad hoc and 12-hour CX figures are operating targets, not recorded achieved results.",
@@ -323,7 +323,7 @@ const caseStudyData = {
             "The first week was used to observe established supplier practices across factory layout, workstations, manufacturing processes, work instructions, quality checks, health and safety, packaging and logistics. Customer-return evidence and known product issues were also used to compare expected quality with what was being produced.",
 
         action:
-            "Supported the MD and sourcing consultant during a face-to-face continuity negotiation with Vivid, explaining the logistics savings and expected cash-flow improvement. At the Hunan operation, created QC sheets, workstation layouts, process-flow documentation, safety rules, inspection checklists, illustrated defect standards, packing standards, 5S/housekeeping guidance and worker instructions. Also advised on weaving retention, critical weld integrity, complete powder-coat coverage and handling of freshly coated frames to prevent finish marks.",
+            "Supported the MD during a face-to-face continuity negotiation with Vivid, explaining the logistics savings and expected cash-flow improvement. At the Hunan operation, created QC sheets, workstation layouts, process-flow documentation, safety rules, inspection checklists, illustrated defect standards, packing standards, 5S/housekeeping guidance and worker instructions. Also advised on weaving retention, critical weld integrity, complete powder-coat coverage and handling of freshly coated frames to prevent finish marks.",
 
         tools:
             "Supplier review, approved samples, customer photographs and complaint evidence, product knowledge, visual inspection, QC documentation, work instructions, 5S, process mapping, packaging standards and factory-floor observation.",
@@ -401,34 +401,34 @@ const caseStudyData = {
     eos: {
 
         kicker:
-            "Business Operations • Optimise Outsourcing",
+            "Business Operations • UK outsourcing business",
 
         title:
-            "Embedding an operating system for execution",
+            "Building a business operating system (EOS)",
 
         summary:
-            "Internal EOS Integrator ownership across planning, meeting cadence, Rocks, scorecards, accountability and issue follow-through.",
+            "Internal EOS Integrator and Operations Manager work for a UK outsourcing business. This was internal Integrator work, not EOS Implementer certification.",
 
         problem:
-            "A growing business needed a repeatable mechanism for turning leadership priorities into visible commitments, weekly follow-through and cross-functional accountability.",
+            "Internal EOS Integrator and Operations Manager work for a UK outsourcing business, covering leadership cadence, departmental follow-through and standard operating processes.",
 
         analysis:
-            "The requirement was broader than running meetings. Vision, quarterly priorities, scorecards, Issues/IDS, current and future accountabilities and department-level execution needed to connect to one operating rhythm.",
+            "The operating system used SLT and departmental Level 10 meetings, daily huddles, quarterly Rocks and VTO reviews, the Accountability Chart, the Proven Process and an 18-KPI leadership scorecard.",
 
         action:
-            "Functioned as the internal Integrator: owned the quarterly VTO review cadence, ran SLT Level 10 meetings, managed company and departmental Rocks in Sage HR using RAG status, created and maintained current/future Accountability Charts, owned the Issues List and Microsoft Teams Planner follow-up, operated daily huddles and other tactical meeting rhythms, ran the weekly Win the Week execution practice, and owned the leadership KPI scorecard process recorded as 18 named KPIs.",
+            "Ran SLT and departmental Level 10 meetings, daily huddles, and quarterly Rocks and VTO reviews. Kept the Accountability Chart, created the Proven Process, and owned an 18-KPI leadership scorecard. Wrote about 10 SOPs from scratch, including billing and direct debit, recruitment, and tools approval. Standardised onboarding and GoCardless direct debit with Xero.",
 
         tools:
-            "EOS/VTO, Level 10s, IDS, quarterly Rocks, Sage HR RAG tracking, current/future Accountability Charts, Microsoft Teams Planner, KPI scorecards, daily huddles, cash-flow tactical reviews and quarterly organisational check-ups.",
+            "EOS Level 10 meetings, daily huddles, quarterly Rocks and VTO reviews, Accountability Chart, Proven Process, 18-KPI leadership scorecard, SOPs, onboarding, GoCardless direct debit and Xero.",
 
         result:
-            "A structured cross-functional execution rhythm",
+            "Projected cash position moved from about GBP 2,000-5,000 negative to about GBP 10,000 positive",
 
         resultDetail:
-            "Leadership priorities were connected to weekly measures, quarterly Rocks, issue-solving, ownership and recurring review rather than left as isolated plans.",
+            "A cash-flow timing change brought collections forward, moving the projected position from approximately GBP 2,000-5,000 negative to approximately GBP 10,000 positive.",
 
         learning:
-            "Demonstrates operating-system thinking: connecting vision, measures, meetings, accountability and decision-making. Strategic content was collaboratively authored; the operating cadence and Integrator mechanism were the core area of ownership."
+            "Demonstrates internal EOS Integrator ownership of operating cadence, accountability, standard work and cash-flow timing. This is not a claim of EOS Implementer certification."
 
     },
 
