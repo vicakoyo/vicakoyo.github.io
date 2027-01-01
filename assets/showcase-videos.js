@@ -204,8 +204,11 @@ window.SHOWCASE_VIDEOS = [
                 "</div>" +
                 '<div class="showcase-card-copy">' +
                     '<p class="section-kicker">' + escapeHtml(video.videoTitle) + "</p>" +
-                    "<h3>" + escapeHtml(video.title) + "</h3>" +
-                    '<p class="gallery-metric">' + escapeHtml(video.impact) + "</p>" +
+                    '<h3><a href="' + youtubeWatchUrl(video.youtubeId) +
+                    '" target="_blank" rel="noopener noreferrer">' + escapeHtml(video.title) + "</a></h3>" +
+                    '<p class="gallery-metric"><a href="' + youtubeWatchUrl(video.youtubeId) +
+                    '" target="_blank" rel="noopener noreferrer">' + escapeHtml(video.impact) +
+                    ". Watch " + escapeHtml(video.videoTitle) + "</a></p>" +
                     '<p class="gallery-summary">' + escapeHtml(summaries[video.id] || video.solution) + "</p>" +
                     '<div class="showcase-tools">' + toolsMarkup((video.tools || []).slice(0, 4)) + "</div>" +
                     '<div class="showcase-links gallery-links">' + links.join("") + "</div>" +

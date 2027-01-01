@@ -2724,49 +2724,90 @@ if (savingsBars) {
 
 
 const journey = document.getElementById("order-journey");
-const journeyProgress = document.getElementById("journeyProgress");
-const journeyParcel = document.getElementById("journeyParcel");
 const journeySteps = journey ? journey.querySelectorAll(".journey-steps li") : [];
+const journeyMaps = journey ? journey.querySelectorAll(".journey-map") : [];
+const journeyCounts = journey ? journey.querySelectorAll("[data-count]") : [];
+
+function formatJourneyCount(node, value) {
+    const prefix = node.getAttribute("data-prefix") || "";
+    const suffix = node.getAttribute("data-suffix") || "";
+    const rounded = Math.round(value);
+    const text = rounded >= 1000 ? rounded.toLocaleString("en-GB") : String(rounded);
+    node.textContent = prefix + text + suffix;
+}
 
 function setJourneyProgress(progress) {
 
     const clamped = Math.min(1, Math.max(0, progress));
 
-    if (journeyProgress) {
-        journeyProgress.style.transform = "scaleX(" + clamped + ")";
-    }
-
-    if (journeyParcel) {
-        journeyParcel.style.left = (clamped * 100) + "%";
-        journeyParcel.style.marginLeft = clamped > 0.98 ? "-20px" : "0";
-    }
+    journeyMaps.forEach(map => {
+        const draw = map.querySelector(".journey-draw");
+        const parcel = map.querySelector(".journey-parcel");
+        if (!draw) {
+            return;
+        }
+        const length = draw.getTotalLength();
+        draw.style.strokeDasharray = String(length);
+        draw.style.strokeDashoffset = String(length * (1 - clamped));
+        if (parcel) {
+            const point = draw.getPointAtLength(length * clamped);
+            parcel.setAttribute("transform", "translate(" + point.x + " " + point.y + ")");
+        }
+    });
 
     const active = Math.min(journeySteps.length - 1, Math.floor(clamped * journeySteps.length));
 
     journeySteps.forEach((step, index) => {
-        step.classList.toggle("is-active", index <= active);
+        step.classList.toggle("is-active", clamped > 0 && index <= active);
     });
 
+    journeyCounts.forEach(node => {
+        const target = Number(node.getAttribute("data-count") || "0");
+        const stage = node.closest("li");
+        const stageIndex = stage ? Number(stage.getAttribute("data-stage") || "0") : 0;
+        const local = Math.min(1, Math.max(0, clamped * journeySteps.length - stageIndex));
+        formatJourneyCount(node, target * local);
+    });
+
+}
+
+function completeJourney() {
+    setJourneyProgress(1);
+    journeyCounts.forEach(node => {
+        formatJourneyCount(node, Number(node.getAttribute("data-count") || "0"));
+    });
+    journeySteps.forEach(step => step.classList.add("is-active"));
+    if (journey) {
+        journey.classList.add("journey-complete");
+        journey.classList.remove("is-armed");
+    }
 }
 
 if (journey) {
 
     if (reducedMotion) {
-        setJourneyProgress(1);
+        completeJourney();
     } else {
         journey.classList.add("is-armed");
         setJourneyProgress(0);
 
         let journeyTick = 0;
+        let journeyDone = false;
 
         const updateJourney = () => {
             journeyTick = 0;
+            if (journeyDone) {
+                return;
+            }
             const rect = journey.getBoundingClientRect();
-            const start = window.innerHeight * 0.72;
-            const end = window.innerHeight * 0.28;
-            const travel = Math.max(1, rect.height - window.innerHeight + start);
+            const start = window.innerHeight * 0.78;
+            const travel = Math.max(1, rect.height - window.innerHeight * 0.35);
             const progress = (start - rect.top) / travel;
             setJourneyProgress(progress);
+            if (progress >= 1) {
+                journeyDone = true;
+                completeJourney();
+            }
         };
 
         const scheduleJourney = () => {
@@ -2780,9 +2821,11 @@ if (journey) {
         window.addEventListener("resize", scheduleJourney);
         updateJourney();
         window.setTimeout(() => {
-            setJourneyProgress(1);
-            journey.classList.add("journey-complete");
-        }, 4000);
+            if (!journeyDone) {
+                journeyDone = true;
+                completeJourney();
+            }
+        }, 8000);
     }
 
 }
