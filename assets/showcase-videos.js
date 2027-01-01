@@ -33,7 +33,7 @@ window.SHOWCASE_VIDEOS = [
         thumbnail: "assets/thumbnails/ai-invoicing.webp",
         problem: "Invoices were keyed by hand from work orders and customer POs spread across two inboxes, which risked billing errors, duplicate invoices and late payment.",
         solution: "When a work order moves to shipping in Trello, an n8n workflow finds the customer's PO in Gmail, Gemini AI reads it, and fixed business rules validate the customer, products, agreed prices and duplicates, then a draft invoice is created in Xero with the PO attached for human approval.",
-        impact: "About 5 hours saved a week",
+        impact: "About 5 hours saved per week.",
         tools: [
             "n8n",
             "Gemini",
@@ -56,7 +56,7 @@ window.SHOWCASE_VIDEOS = [
         thumbnail: "assets/thumbnails/three-systems-one-answer.webp",
         problem: "Sales reports, paid orders and invoices lived in three separate systems, so reconciling them by hand took hours, especially for historical orders.",
         solution: "An authorised user picks a sales report in Google Drive, and n8n pulls paid orders from Trello and invoices from Xero (read-only, no ledger changes), compares all three and sorts every order into ready to invoice, already invoiced, or exceptions, saving an Excel exceptions report.",
-        impact: "About 8 hours saved per reconciliation",
+        impact: "About 8 hours saved per reconciliation.",
         tools: [
             "n8n",
             "Trello",
@@ -167,26 +167,26 @@ window.SHOWCASE_VIDEOS = [
     function galleryMarkup(video) {
 
         const summaries = {
-            "ai-invoicing": "Prepares validated Xero draft invoices from Trello work orders and customer purchase orders, checking agreed prices and duplicates, then holding each draft for human approval.",
-            "three-systems": "Reconciles sales reports, paid orders and Xero invoices across 200 orders, then produces an Excel report of matched records and exceptions for focused review by the team."
+            "ai-invoicing": "Prepares validated Xero draft invoices from Trello work orders and customer purchase orders, checking agreed prices and duplicates before human approval.",
+            "three-systems": "Reconciles sales reports, paid orders and Xero invoices across 200 orders, producing an Excel report of matched records and exceptions."
         };
 
         const links = [];
 
         links.push(
             '<a href="' + youtubeWatchUrl(video.youtubeId) +
-            '" target="_blank" rel="noopener noreferrer">Watch walkthrough</a>'
+            '" target="_blank" rel="noopener noreferrer">Watch walkthrough ↗</a>'
         );
 
         if (video.caseStudyHref) {
             links.push(
                 '<a href="' + escapeHtml(video.caseStudyHref) +
-                '" target="_blank" rel="noopener noreferrer">Case study</a>'
+                '" target="_blank" rel="noopener noreferrer">Read case study ↗</a>'
             );
         } else {
             links.push(
-                '<button class="case-cta gallery-details-toggle" type="button" aria-expanded="false" aria-controls="details-' +
-                escapeHtml(video.id) + '">Case study</button>'
+                '<button class="gallery-details-toggle" type="button" aria-expanded="false" aria-controls="details-' +
+                escapeHtml(video.id) + '">Read case study ↗</button>'
             );
         }
 
@@ -206,9 +206,7 @@ window.SHOWCASE_VIDEOS = [
                     '<p class="section-kicker">' + escapeHtml(video.videoTitle) + "</p>" +
                     '<h3><a href="' + youtubeWatchUrl(video.youtubeId) +
                     '" target="_blank" rel="noopener noreferrer">' + escapeHtml(video.title) + "</a></h3>" +
-                    '<p class="gallery-metric"><a href="' + youtubeWatchUrl(video.youtubeId) +
-                    '" target="_blank" rel="noopener noreferrer">' + escapeHtml(video.impact) +
-                    ". Watch " + escapeHtml(video.videoTitle) + "</a></p>" +
+                    '<p class="gallery-metric">' + escapeHtml(video.impact) + "</p>" +
                     '<p class="gallery-summary">' + escapeHtml(summaries[video.id] || video.solution) + "</p>" +
                     '<div class="showcase-tools">' + toolsMarkup((video.tools || []).slice(0, 4)) + "</div>" +
                     '<div class="showcase-links gallery-links">' + links.join("") + "</div>" +
