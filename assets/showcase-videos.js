@@ -197,7 +197,7 @@ window.SHOWCASE_VIDEOS = [
         );
 
         return (
-            '<article class="showcase-card gallery-card reveal" id="showcase-' +
+            '<article class="showcase-card gallery-card" id="showcase-' +
             escapeHtml(video.id) + '">' +
                 '<div class="showcase-card-media gallery-media">' +
                     playerMarkup(video, "lazy") +

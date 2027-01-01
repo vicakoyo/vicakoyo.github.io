@@ -47,8 +47,8 @@
     </script>
     <link rel="preload" href="assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="assets/portrait/victor-720.webp?v=20270101-2" as="image" type="image/webp">
-    <link rel="stylesheet" href="style.css?v=20270101-1">
+    <link rel="preload" href="assets/portrait/victor-720.webp?v=20270101-5" as="image" type="image/webp">
+    <link rel="stylesheet" href="style.css?v=20270101-5">
     <link rel="stylesheet" href="assets/vendor/lite-youtube.css?v=20270101-1">
 </head>
 <body>
@@ -90,12 +90,9 @@
                     </div>
                     <div class="hero-portrait">
                         <div class="hero-portrait-stage">
-                            <div class="hero-portrait-glow" aria-hidden="true"></div>
-                            <div class="hero-portrait-panel" aria-hidden="true"></div>
                             <picture>
-                                <source type="image/avif" srcset="assets/portrait/victor-cutout-240.avif?v=20270101-4 240w, assets/portrait/victor-cutout-360.avif?v=20270101-4 360w, assets/portrait/victor-480.avif?v=20270101-4 480w, assets/portrait/victor-640.avif?v=20270101-4 640w, assets/portrait/victor-720.avif?v=20270101-4 720w, assets/portrait/victor-880.avif?v=20270101-4 880w" sizes="(max-width: 768px) 176px, (max-width: 1040px) 34vw, 30vw">
-                                <source type="image/webp" srcset="assets/portrait/victor-cutout-240.webp?v=20270101-4 240w, assets/portrait/victor-cutout-360.webp?v=20270101-4 360w, assets/portrait/victor-480.webp?v=20270101-4 480w, assets/portrait/victor-640.webp?v=20270101-4 640w, assets/portrait/victor-720.webp?v=20270101-4 720w, assets/portrait/victor-880.webp?v=20270101-4 880w" sizes="(max-width: 768px) 176px, (max-width: 1040px) 34vw, 30vw">
-                                <img src="assets/portrait/victor-480.png?v=20270101-4" alt="Victor Akoyo, operations and supply chain leader" width="480" height="637" decoding="sync" fetchpriority="high">
+                                <source type="image/webp" srcset="assets/portrait/victor-240.webp?v=20270101-5 240w, assets/portrait/victor-360.webp?v=20270101-5 360w, assets/portrait/victor-480.webp?v=20270101-5 480w, assets/portrait/victor-640.webp?v=20270101-5 640w, assets/portrait/victor-720.webp?v=20270101-5 720w, assets/portrait/victor-852.webp?v=20270101-5 852w" sizes="(max-width: 480px) 132px, (max-width: 768px) 220px, (max-width: 1040px) 34vw, 30vw">
+                                <img src="assets/portrait/victor-480.png?v=20270101-5" alt="Victor Akoyo, operations and supply chain leader" width="480" height="503" decoding="sync" fetchpriority="high">
                             </picture>
                         </div>
                     </div>
@@ -138,7 +135,7 @@
             <div class="container">
                 <p class="section-kicker">Flagship case study · Rattan Direct</p>
                 <h2>Redesigning logistics. Delivering annual savings.</h2>
-                <p class="flagship-metric">GBP <span class="counter" data-start="0" data-target="520">520</span>,000</p>
+                <p class="flagship-metric">GBP 520,000</p>
                 <p class="flagship-metric-label">Annual logistics savings</p>
                 <p>I led the redesign of warehouse, 3PL and last-mile operations for a UK eCommerce business. The work covered provider selection, commercial negotiation, storage and picking economics, carrier performance and the transition to a more efficient logistics model.</p>
                 <div class="savings-bars" id="savingsBars" aria-label="Savings breakdown">
@@ -187,26 +184,10 @@
                 <div class="container">
                     <p class="section-kicker">Operating path</p>
                     <h2 id="journeyTitle">From supplier to customer.</h2>
-                    <p class="section-intro">An order moves through supplier, warehouse, 3PL and customer. The route draws forward as you scroll.</p>
+                    <p class="section-intro">An order moves through supplier, warehouse, 3PL and customer.</p>
                     <div class="journey-board">
-                        <svg class="journey-map journey-map-wide" viewBox="0 0 960 148" aria-hidden="true" focusable="false">
-                            <path class="journey-track" d="M36 86 C 150 18, 250 132, 372 74 S 620 18, 744 78 S 860 124, 924 62"></path>
-                            <path class="journey-draw" d="M36 86 C 150 18, 250 132, 372 74 S 620 18, 744 78 S 860 124, 924 62"></path>
-                            <g class="journey-parcel">
-                                <rect x="-11" y="-9" width="22" height="18" rx="4"></rect>
-                                <path d="M-11 -2 H11 M0 -9 V9"></path>
-                            </g>
-                        </svg>
-                        <svg class="journey-map journey-map-tall" viewBox="0 0 72 560" aria-hidden="true" focusable="false">
-                            <path class="journey-track" d="M36 18 C 58 90, 14 150, 36 214 S 58 330, 36 392 S 16 490, 36 542"></path>
-                            <path class="journey-draw" d="M36 18 C 58 90, 14 150, 36 214 S 58 330, 36 392 S 16 490, 36 542"></path>
-                            <g class="journey-parcel">
-                                <rect x="-11" y="-9" width="22" height="18" rx="4"></rect>
-                                <path d="M-11 -2 H11 M0 -9 V9"></path>
-                            </g>
-                        </svg>
                         <ol class="journey-steps">
-                            <li data-stage="0">
+                            <li>
                                 <span class="journey-icon" aria-hidden="true">
                                     <svg viewBox="0 0 32 32" focusable="false"><path d="M4 26 V14 L16 6 L28 14 V26 Z"></path><path d="M12 26 V18 H20 V26"></path></svg>
                                 </span>
@@ -214,28 +195,28 @@
                                 <span class="journey-kpi">China</span>
                                 <span>Manufacturing partners and supply continuity.</span>
                             </li>
-                            <li data-stage="1">
+                            <li>
                                 <span class="journey-icon" aria-hidden="true">
                                     <svg viewBox="0 0 32 32" focusable="false"><path d="M5 12 H27 V26 H5 Z"></path><path d="M5 12 L16 5 L27 12"></path><path d="M11 18 H21"></path></svg>
                                 </span>
                                 <strong>Warehouse</strong>
-                                <span class="journey-kpi"><span data-count="1000" data-suffix="+">1,000+</span> SKUs</span>
+                                <span class="journey-kpi">1,000+ SKUs</span>
                                 <span>Stock under active control.</span>
                             </li>
-                            <li data-stage="2">
+                            <li>
                                 <span class="journey-icon" aria-hidden="true">
                                     <svg viewBox="0 0 32 32" focusable="false"><path d="M3 20 H19 V10 H3 Z"></path><path d="M19 14 H25 L29 20 V24 H19"></path><circle cx="9" cy="24" r="2.4"></circle><circle cx="24" cy="24" r="2.4"></circle></svg>
                                 </span>
                                 <strong>3PL</strong>
-                                <span class="journey-kpi"><span data-count="60" data-prefix="~">~60</span> containers</span>
+                                <span class="journey-kpi">~60 containers</span>
                                 <span>Peak monthly inbound volume.</span>
                             </li>
-                            <li data-stage="3">
+                            <li>
                                 <span class="journey-icon" aria-hidden="true">
                                     <svg viewBox="0 0 32 32" focusable="false"><circle cx="16" cy="11" r="4.2"></circle><path d="M7 26 C 8 19, 24 19, 25 26"></path></svg>
                                 </span>
                                 <strong>Customer</strong>
-                                <span class="journey-kpi">12% to <span data-count="4" data-suffix="%">4%</span></span>
+                                <span class="journey-kpi">12% to 4%</span>
                                 <span>Returns reduced by CBM.</span>
                             </li>
                         </ol>
@@ -289,7 +270,7 @@
                 <h2>Selected business transformations.</h2>
                 <p class="section-intro">International suppliers, quality, operating rhythm and business systems, shown with the evidence behind each result.</p>
 
-                <article id="work-china" class="case-feature reveal">
+                <article id="work-china" class="case-feature">
                     <div class="case-photos">
                         <img src="images/china/china-vivid-supplier-visit.webp" alt="Victor Akoyo during a supplier factory visit in China" width="1152" height="1536" loading="lazy">
                         <div class="case-photo-stack">
@@ -307,7 +288,7 @@
                 </article>
 
                 <div class="case-grid">
-                    <article id="work-quality" class="case-card reveal case-trigger" data-case="quality" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Read quality case study: reducing returns from 12% to 4%">
+                    <article id="work-quality" class="case-card case-trigger" data-case="quality" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Read quality case study: reducing returns from 12% to 4%">
                         <div class="case-visual">
                             <p class="section-kicker">Quality transformation</p>
                             <strong class="gallery-metric">12% to 4%</strong>
@@ -318,7 +299,7 @@
                         <span class="case-cta">Read quality case study</span>
                     </article>
 
-                    <article id="work-eos" class="case-card reveal case-trigger" data-case="eos" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Read EOS case study: 18 KPI leadership scorecard">
+                    <article id="work-eos" class="case-card case-trigger" data-case="eos" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Read EOS case study: 18 KPI leadership scorecard">
                         <div class="case-visual">
                             <p class="section-kicker">EOS leadership</p>
                             <strong class="gallery-metric">18 KPIs</strong>
@@ -329,7 +310,7 @@
                         <span class="case-cta">Read EOS case study</span>
                     </article>
 
-                    <article id="work-dtc" class="case-card reveal case-trigger" data-case="dtc" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Read inventory case study: connected inventory across retail and DTC channels">
+                    <article id="work-dtc" class="case-card case-trigger" data-case="dtc" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Read inventory case study: connected inventory across retail and DTC channels">
                         <div class="case-visual">
                             <p class="section-kicker">Retail inventory</p>
                             <strong class="gallery-metric">Connected inventory</strong>
@@ -340,7 +321,7 @@
                         <span class="case-cta">Read inventory case study</span>
                     </article>
 
-                    <article id="work-sharepoint" class="case-card reveal case-trigger" data-case="sharepoint" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Read business systems case study: central operating system">
+                    <article id="work-sharepoint" class="case-card case-trigger" data-case="sharepoint" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Read business systems case study: central operating system">
                         <div class="case-visual">
                             <p class="section-kicker">Business systems</p>
                             <strong class="gallery-metric">Central operating system</strong>
@@ -362,7 +343,7 @@
 
                 <div id="showcaseFeatured" hidden></div>
                 <div id="showcaseGrid" class="showcase-grid showcase-gallery">
-                    <article class="showcase-card gallery-card reveal" id="showcase-ai-invoicing">
+                    <article class="showcase-card gallery-card" id="showcase-ai-invoicing">
                         <div class="showcase-card-media gallery-media">
                             <lite-youtube videoid="8SFpYiB48Cw" playlabel="Watch AI Does My Invoicing">
                                 <img class="lite-youtube-poster" src="assets/thumbnails/ai-invoicing.webp" alt="AI Does My Invoicing video thumbnail" width="1280" height="720" loading="lazy" decoding="async">
@@ -382,7 +363,7 @@
                         </div>
                     </article>
 
-                    <article class="showcase-card gallery-card reveal" id="showcase-three-systems">
+                    <article class="showcase-card gallery-card" id="showcase-three-systems">
                         <div class="showcase-card-media gallery-media">
                             <lite-youtube videoid="32KoNQftmXk" playlabel="Watch 3 Systems, 1 Answer">
                                 <img class="lite-youtube-poster" src="assets/thumbnails/three-systems-one-answer.webp" alt="3 Systems, 1 Answer video thumbnail" width="1280" height="720" loading="lazy" decoding="async">
@@ -429,11 +410,11 @@
                 </section>
 
                 <div class="project-library" id="projectLibrary">
-                    <article class="project-card reveal case-trigger" id="automation-command" data-case="commandCenter" tabindex="0" role="button" aria-haspopup="dialog">
+                    <article class="project-card case-trigger" id="automation-command" data-case="commandCenter" tabindex="0" role="button" aria-haspopup="dialog">
                         <h3>Supply Chain Command Center</h3>
                         <p>Departmental Google Sheets dashboard for KPI tracking and daily priorities, plus a daily customer service stock snapshot across Shopify, InfoPlus WMS and ShipBob.</p>
                     </article>
-                    <article class="project-card reveal case-trigger" data-case="aiOperations" tabindex="0" role="button" aria-haspopup="dialog">
+                    <article class="project-card case-trigger" data-case="aiOperations" tabindex="0" role="button" aria-haspopup="dialog">
                         <h3>AI-assisted supply chain operations</h3>
                         <p>Human-in-the-loop Grok / Grok Bot, Claude and ChatGPT workflows for retail and 3PL coordination, with review before action.</p>
                     </article>
@@ -479,7 +460,7 @@
 
         <section class="section" id="expertise">
             <div class="container">
-                <div class="framework reveal" id="operatingFramework">
+                <div class="framework" id="operatingFramework">
                     <p class="eyebrow">My operating approach</p>
                     <h2>Operations leads. AI supports.</h2>
                     <p>I connect people, processes and systems to measurable business outcomes. Technology accelerates the operating cycle. People retain ownership of decisions.</p>
@@ -498,7 +479,7 @@
                 <p class="section-kicker">Career experience</p>
                 <h2>From engineering to operations leadership.</h2>
                 <div class="timeline">
-                    <article class="timeline-item reveal">
+                    <article class="timeline-item">
                         <div class="timeline-date">Sep 2026 to Present</div>
                         <div class="timeline-content">
                             <h3>Supply Chain &amp; Operations Manager</h3>
@@ -508,7 +489,7 @@
                         </div>
                     </article>
 
-                    <article class="timeline-item reveal">
+                    <article class="timeline-item">
                         <div class="timeline-date">Dec 2022 to Aug 2026</div>
                         <div class="timeline-content">
                             <h3><a class="employer-link" href="https://www.optimiseoutsourcing.co.uk/" target="_blank" rel="noopener noreferrer">Optimise Outsourcing</a></h3>
@@ -529,7 +510,7 @@
                         </div>
                     </article>
 
-                    <article class="timeline-item timeline-item-compact reveal">
+                    <article class="timeline-item timeline-item-compact">
                         <div class="timeline-date">2018 to 2022</div>
                         <div class="timeline-content">
                             <h3>Engineering, quality and technical leadership</h3>
@@ -551,25 +532,25 @@
                 <p class="section-kicker">Systems, education and credentials</p>
                 <h2>Systems and technology.</h2>
                 <div class="systems-grid">
-                    <article class="system-card reveal">
+                    <article class="system-card">
                         <h3>Commerce and fulfilment</h3>
                         <ul class="chip-list">
                             <li>Shopify</li><li>Amazon Seller Central</li><li>Walmart Supplier One</li><li>Target</li><li>ShipBob</li><li>InfoPlus WMS</li><li>SPS Commerce</li>
                         </ul>
                     </article>
-                    <article class="system-card reveal">
+                    <article class="system-card">
                         <h3>Business systems</h3>
                         <ul class="chip-list">
                             <li>Microsoft 365</li><li>SharePoint</li><li>OrderWise</li><li>Xero</li><li>SAP PM</li><li>Sage HR</li><li>eDesk</li>
                         </ul>
                     </article>
-                    <article class="system-card reveal">
+                    <article class="system-card">
                         <h3>Analytics and reporting</h3>
                         <ul class="chip-list">
                             <li>Excel</li><li>Power BI</li><li>Google Sheets</li><li>KPI scorecards</li>
                         </ul>
                     </article>
-                    <article class="system-card reveal">
+                    <article class="system-card">
                         <h3>Automation and AI</h3>
                         <ul class="chip-list">
                             <li>n8n</li><li>Make.com</li><li>Power Automate</li><li>Apps Script</li><li>ChatGPT</li><li>Claude</li><li>Grok</li>
@@ -577,12 +558,12 @@
                     </article>
                 </div>
                 <div class="credential-grid" id="education">
-                    <article class="credential-card reveal">
+                    <article class="credential-card">
                         <p class="section-kicker">2018</p>
                         <h3>BSc Control &amp; Instrumentation</h3>
                         <p>Jomo Kenyatta University of Agriculture and Technology. Second Class Honours.</p>
                     </article>
-                    <article class="credential-card reveal">
+                    <article class="credential-card">
                         <p class="section-kicker">Certifications</p>
                         <h3>Operations, service and quality</h3>
                         <p>ITIL 4, Scrum.</p>
@@ -651,7 +632,7 @@
     </div>
 
     <script src="assets/vendor/lite-youtube.js?v=20270101-1"></script>
-    <script src="assets/showcase-videos.js?v=20270101-1"></script>
-    <script src="script.js?v=20270101-1"></script>
+    <script src="assets/showcase-videos.js?v=20270101-5"></script>
+    <script src="script.js?v=20270101-5"></script>
 </body>
 </html>
