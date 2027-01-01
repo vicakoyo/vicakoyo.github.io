@@ -413,10 +413,20 @@ a:hover { color: var(--navy); }
 
 .hero-portrait img {
     width: auto;
-    height: min(62svh, 540px);
+    height: min(64svh, 660px);
     max-width: 100%;
     object-fit: contain;
     object-position: center center;
+    -webkit-mask-image:
+        linear-gradient(to bottom, #000 0%, #000 54%, rgba(0, 0, 0, 0.72) 76%, transparent 100%),
+        radial-gradient(ellipse 80% 76% at 50% 36%, #000 64%, transparent 94%);
+    -webkit-mask-repeat: no-repeat;
+    -webkit-mask-composite: source-in;
+    mask-image:
+        linear-gradient(to bottom, #000 0%, #000 54%, rgba(0, 0, 0, 0.72) 76%, transparent 100%),
+        radial-gradient(ellipse 80% 76% at 50% 36%, #000 64%, transparent 94%);
+    mask-repeat: no-repeat;
+    mask-composite: intersect;
 }
 
 .hero-proof {
@@ -1358,8 +1368,8 @@ a:hover { color: var(--navy); }
 
     .impact-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .impact-strip .impact-metric { grid-column: 1 / -1; }
-    .hero-portrait-stage { width: min(100%, 380px); }
-    .hero-portrait img { height: min(64svh, 520px); }
+    .hero-portrait-stage { width: min(100%, 400px); }
+    .hero-portrait img { height: min(64svh, 560px); }
     .hero-proof { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .timeline-item { grid-template-columns: 1fr; }
 }
@@ -1463,16 +1473,16 @@ a:hover { color: var(--navy); }
 
     .hero-portrait { display: flex; margin: 2px 0 0; align-items: center; }
     .hero-portrait-stage {
-        width: 132px;
+        width: 220px;
         height: auto;
         min-height: 0;
         margin-inline: auto;
         align-items: center;
     }
     .hero-portrait img {
-        height: 128px;
+        height: 210px;
         width: auto;
-        max-width: 132px;
+        max-width: 220px;
     }
     .hero-intro { padding: 0; }
     .hero-identity { align-items: center; text-align: center; margin-bottom: 8px; }
@@ -1924,8 +1934,6 @@ a:hover { color: var(--navy); }
 }
 
 @media (max-width: 360px) {
-    .hero-portrait-stage { width: 120px; height: auto; }
-    .hero-portrait img { height: 118px; max-width: 120px; }
     .hero h1 { font-size: 1.85rem; }
     .flagship-stats { grid-template-columns: 1fr; }
     .impact-strip { grid-template-columns: 1fr; }
@@ -1977,8 +1985,8 @@ a:hover { color: var(--navy); }
     }
 
     .hero-portrait { margin: 0; }
-    .hero-portrait-stage { width: 124px; }
-    .hero-portrait img { height: 118px; max-width: 124px; }
+    .hero-portrait-stage { width: 220px; }
+    .hero-portrait img { height: 210px; max-width: 220px; }
 
     .hero-proof {
         grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -2012,11 +2020,17 @@ a:hover { color: var(--navy); }
     .hero-meta { margin-top: 6px; font-size: 0.82rem; }
 }
 
+/* Tall phones keep the larger portrait; shorter screens step it down. */
+@media (max-width: 768px) and (max-height: 820px) {
+    .hero-portrait-stage { width: 168px; }
+    .hero-portrait img { height: 160px; max-width: 168px; }
+}
+
 @media (max-width: 768px) and (max-height: 700px) {
     .hero { padding: 6px 0 8px; }
     .hero-lead { font-size: 0.88rem; }
-    .hero-portrait-stage { width: 108px; }
-    .hero-portrait img { height: 102px; max-width: 108px; }
+    .hero-portrait-stage { width: 136px; }
+    .hero-portrait img { height: 132px; max-width: 136px; }
     .hero-proof em { display: none; }
     .hero-meta { display: none; }
     .hero-actions .button { min-height: 40px; }
@@ -2024,13 +2038,16 @@ a:hover { color: var(--navy); }
 
 @media (max-width: 380px) {
     .hero h1 { font-size: 1.62rem; }
-    .hero-portrait-stage { width: 112px; }
-    .hero-portrait img { height: 108px; max-width: 112px; }
 }
 
 @media (min-width: 481px) and (max-width: 768px) {
-    .hero-portrait-stage { width: 220px; }
-    .hero-portrait img { height: 210px; max-width: 220px; }
+    .hero-portrait-stage { width: 240px; }
+    .hero-portrait img { height: 220px; max-width: 240px; }
     .hero h1 { font-size: 2.35rem; }
     .hero-lead { font-size: 1.05rem; }
+}
+
+@media (min-width: 481px) and (max-width: 768px) and (max-height: 820px) {
+    .hero-portrait-stage { width: 176px; }
+    .hero-portrait img { height: 168px; max-width: 176px; }
 }
