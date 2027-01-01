@@ -1240,7 +1240,7 @@ document
                         )
                     ) {
 
-                        event.preventDefault();
+                        return;
 
                     }
 
