@@ -2003,7 +2003,7 @@ a:hover { color: var(--navy); }
 
 .journey h2 {
     margin: 0;
-    max-width: 18ch;
+    max-width: 22ch;
     color: var(--ink);
     font-family: Manrope, "Manrope Fallback", sans-serif;
     font-size: clamp(1.9rem, 3.4vw, 2.85rem);
