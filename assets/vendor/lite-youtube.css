@@ -90,12 +90,6 @@ lite-youtube {
 }
 
 
-.lite-youtube-play:hover {
-
-    transform: scale(1.04);
-}
-
-
 .lite-youtube-play:focus-visible {
 
     outline: 3px solid rgba(255, 255, 255, 0.85);

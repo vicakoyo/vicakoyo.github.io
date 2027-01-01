@@ -46,16 +46,12 @@
     --max: 1280px;
     --header: 72px;
     --shadow: 0 18px 40px rgba(11, 25, 41, 0.08);
-    --motion-fast: 160ms;
-    --motion-normal: 260ms;
-    --motion-slow: 500ms;
-    --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 * { box-sizing: border-box; }
 
 html {
-    scroll-behavior: smooth;
+    scroll-behavior: auto;
     scroll-padding-top: 88px;
     overflow-x: clip;
 }
@@ -195,7 +191,6 @@ a:hover { color: var(--navy); }
     height: 2px;
     margin: 5px 0;
     background: white;
-    transition: transform var(--motion-fast) var(--ease-out);
 }
 
 .mobile-menu-button[aria-expanded="true"] span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
@@ -1343,26 +1338,6 @@ a:hover { color: var(--navy); }
     justify-content: flex-end;
     gap: 10px;
     margin-top: 20px;
-}
-
-@media (hover: hover) {
-    .case-card:hover,
-    .project-card:hover,
-    .gallery-card:hover,
-    .showcase-card:hover {
-        transform: translateY(-4px);
-        transition: transform var(--motion-normal) var(--ease-out);
-    }
-
-    .case-photos img,
-    .gallery-card img {
-        transition: transform var(--motion-normal) var(--ease-out);
-    }
-
-    .case-feature:hover .case-photos img,
-    .gallery-card:hover .lite-youtube-poster {
-        transform: scale(1.025);
-    }
 }
 
 @media (max-width: 1040px) {
