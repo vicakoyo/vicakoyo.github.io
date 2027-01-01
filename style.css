@@ -364,10 +364,21 @@ a:hover { color: var(--navy); }
 .hero-meta {
     display: flex;
     flex-wrap: wrap;
-    gap: 16px;
-    margin-top: 22px;
-    color: rgba(255, 255, 255, 0.72);
-    font-size: 0.95rem;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 8px;
+    margin-top: 16px;
+    color: rgba(255, 255, 255, 0.58);
+    font-size: 0.82rem;
+}
+
+.hero-availability {
+    display: inline-flex;
+    align-items: center;
+}
+
+.hero-meta-sep {
+    opacity: 0.7;
 }
 
 .availability-dot {
@@ -429,9 +440,9 @@ a:hover { color: var(--navy); }
 }
 
 .hero-place {
-    margin: 10px 0 0;
-    color: rgba(255, 255, 255, 0.58);
-    font-size: 0.88rem;
+    margin: 0;
+    color: inherit;
+    font-size: inherit;
 }
 
 .hero-proof {
@@ -912,7 +923,7 @@ a:hover { color: var(--navy); }
     margin-top: 16px;
 }
 
-.showcase-group-finance .showcase-grid:has(> :nth-child(3)) {
+.showcase-group-systems .showcase-grid:has(> :nth-child(3)) {
     grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
@@ -1465,7 +1476,7 @@ a:hover { color: var(--navy); }
     .framework-steps,
     .systems-grid,
     .project-library,
-    .showcase-group-finance .showcase-grid:has(> :nth-child(3)) {
+    .showcase-group-systems .showcase-grid:has(> :nth-child(3)) {
         grid-template-columns: 1fr 1fr;
     }
 
@@ -1544,6 +1555,8 @@ a:hover { color: var(--navy); }
     .showcase-gallery,
     .showcase-grid,
     .showcase-grid:has(> :nth-child(3)),
+    .showcase-group-systems .showcase-grid,
+    .showcase-group-systems .showcase-grid:has(> :nth-child(3)),
     .showcase-group-finance .showcase-grid,
     .showcase-group-finance .showcase-grid:has(> :nth-child(3)),
     .project-library,
@@ -1608,7 +1621,7 @@ a:hover { color: var(--navy); }
     .hero-proof { margin-top: 0; }
     .hero-proof strong,
     .hero-proof span { opacity: 1; visibility: visible; }
-    .hero-meta { margin-top: 10px; }
+    .hero-meta { margin-top: 10px; justify-content: center; }
     .hero-place { text-align: center; }
     .hero h1 { margin-inline: auto; text-align: center; }
     .hero-lead { text-align: center; }
@@ -2122,43 +2135,60 @@ a:hover { color: var(--navy); }
     :root { --header: 56px; }
 
     .hero {
+        display: flex;
+        flex-direction: column;
         min-height: calc(100vh - var(--header));
         min-height: calc(100svh - var(--header));
         height: auto;
-        padding: 10px 0 14px;
+        padding: 10px 0 12px;
     }
 
     .hero .container,
     .hero-layout {
-        min-height: calc(100vh - var(--header) - 24px);
-        min-height: calc(100svh - var(--header) - 24px);
+        min-height: calc(100vh - var(--header) - 22px);
+        min-height: calc(100svh - var(--header) - 22px);
         height: auto;
     }
 
+    .hero .container {
+        display: flex;
+        flex-direction: column;
+        flex: 1 1 auto;
+    }
+
     .hero-layout {
-        align-content: space-between;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+        align-items: stretch;
+        flex: 1 1 auto;
+        gap: 6px;
         row-gap: 6px;
     }
 
     .hero h1 {
-        font-size: clamp(1.7rem, 7.4vw, 2.05rem);
+        font-size: clamp(1.96rem, 8.4vw, 2.32rem);
         line-height: 1.05;
     }
 
     .hero-lead {
         margin-top: 6px;
-        font-size: 0.92rem;
+        font-size: 0.95rem;
         line-height: 1.35;
     }
 
     .hero-portrait { margin: 0; width: auto; min-height: 0; }
-    .hero-portrait-stage { width: clamp(156px, 48vw, 196px); height: auto; min-height: 0; }
+    .hero-portrait-stage { width: clamp(210px, 66vw, 268px); height: auto; min-height: 0; }
     .hero-portrait img { width: 100%; height: auto; max-width: none; }
+
+    .hero-follow {
+        display: contents;
+    }
 
     .hero-proof {
         grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 6px 10px;
-        margin-top: 2px;
+        gap: 8px 12px;
+        margin-top: 0;
     }
 
     .hero-proof a,
@@ -2167,25 +2197,30 @@ a:hover { color: var(--navy); }
         padding: 6px 0 0;
     }
 
-    .hero-proof strong { font-size: 0.98rem; }
-    .hero-proof span { font-size: 0.74rem; line-height: 1.25; }
-    .hero-proof em { margin-top: 2px; font-size: 0.68rem; }
+    .hero-proof strong { font-size: 1.02rem; }
+    .hero-proof span { font-size: 0.76rem; line-height: 1.25; }
+    .hero-proof em { margin-top: 2px; font-size: 0.7rem; }
 
     .hero-actions {
-        margin-top: 8px;
-        gap: 6px;
+        margin-top: 0;
+        gap: 8px;
     }
 
     .hero-actions .button {
-        min-height: 42px;
+        min-height: 44px;
         width: auto;
         flex: 1 1 auto;
         padding: 0 12px;
-        font-size: 0.92rem;
+        font-size: 0.94rem;
     }
 
-    .hero-meta { margin-top: 6px; font-size: 0.82rem; }
-    .hero-place { margin-top: 6px; font-size: 0.8rem; }
+    .hero-meta {
+        margin-top: 0;
+        justify-content: center;
+        font-size: 0.78rem;
+        color: rgba(255, 255, 255, 0.56);
+    }
+    .hero-place { margin: 0; font-size: inherit; }
 }
 
 /* Short phones keep the same fluid portrait and tighten spacing so the landing still fits. */
@@ -2196,15 +2231,135 @@ a:hover { color: var(--navy); }
     .hero-actions .button { min-height: 40px; }
 }
 
+@media (max-width: 768px) and (min-height: 840px) {
+    .hero h1 { font-size: clamp(2.08rem, 8.8vw, 2.46rem); }
+    .hero-lead { font-size: 1.04rem; }
+    .hero-portrait-stage { width: clamp(236px, 72vw, 300px); }
+}
+
 @media (max-width: 380px) {
-    .hero h1 { font-size: 1.62rem; }
+    .hero h1 { font-size: 1.84rem; }
+    .hero-portrait-stage { width: clamp(196px, 60vw, 224px); }
 }
 
 @media (min-width: 481px) and (max-width: 768px) {
-    .hero-portrait-stage { width: clamp(188px, 32vw, 240px); }
+    .hero-portrait-stage { width: clamp(320px, 52vw, 420px); }
     .hero-portrait img { width: 100%; height: auto; max-width: none; }
-    .hero h1 { font-size: 2.35rem; }
-    .hero-lead { font-size: 1.05rem; }
+    .hero h1 { font-size: 2.7rem; }
+    .hero-lead { font-size: 1.12rem; }
+    .hero-proof,
+    .hero-actions,
+    .hero-meta { width: min(100%, 520px); margin-inline: auto; }
+    .hero-actions { justify-content: center; }
+    .hero-meta,
+    .hero-place { text-align: center; }
+}
+
+@media (min-width: 769px) and (max-width: 1040px) and (orientation: portrait) {
+    .hero {
+        display: flex;
+        flex-direction: column;
+        min-height: calc(100vh - var(--header));
+        min-height: calc(100svh - var(--header));
+        height: auto;
+        padding: 16px 0 18px;
+    }
+
+    .hero .container,
+    .hero-layout {
+        min-height: calc(100vh - var(--header) - 34px);
+        min-height: calc(100svh - var(--header) - 34px);
+        height: auto;
+    }
+
+    .hero .container {
+        display: flex;
+        flex-direction: column;
+        flex: 1 1 auto;
+    }
+
+    .hero-layout {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+        align-items: stretch;
+        flex: 1 1 auto;
+        gap: 10px;
+        row-gap: 10px;
+        grid-template-columns: none;
+        grid-template-areas: none;
+    }
+
+    .hero-intro,
+    .hero-follow,
+    .hero-portrait {
+        grid-area: auto;
+        align-self: stretch;
+        padding: 0;
+    }
+
+    .hero h1 {
+        margin-inline: auto;
+        text-align: center;
+        font-size: clamp(2.6rem, 5.4vw, 3.2rem);
+        max-width: none;
+    }
+
+    .hero-lead,
+    .hero-support {
+        margin-inline: auto;
+        text-align: center;
+    }
+
+    .hero-support {
+        display: block;
+        max-width: 36rem;
+        font-size: 1.05rem;
+    }
+
+    .hero-portrait {
+        display: flex;
+        margin: 0;
+        width: auto;
+        min-height: 0;
+    }
+
+    .hero-portrait-stage {
+        width: clamp(420px, 56vw, 560px);
+        height: auto;
+        min-height: 0;
+        margin-inline: auto;
+    }
+
+    .hero-portrait img { width: 100%; height: auto; max-width: none; }
+
+    .hero-follow { display: contents; }
+
+    .hero-proof {
+        width: min(100%, 640px);
+        margin: 0 auto;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px 24px;
+    }
+
+    .hero-proof strong { font-size: 1.35rem; }
+    .hero-proof span { font-size: 0.95rem; }
+    .hero-proof em { font-size: 0.86rem; }
+
+    .hero-actions .button { min-height: 50px; font-size: 1rem; }
+
+    .hero-actions {
+        width: min(100%, 440px);
+        margin: 0 auto;
+        justify-content: center;
+    }
+
+    .hero-meta {
+        width: min(100%, 560px);
+        margin: 0 auto;
+        justify-content: center;
+        font-size: 0.86rem;
+    }
 }
 
 @media (min-width: 769px) {

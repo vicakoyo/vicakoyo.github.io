@@ -10,10 +10,15 @@ The Operations and Automation Showcase uses click-to-load YouTube players. The p
 
 Video data lives in `assets/showcase-videos.js`. Matching cards are also written in `index.html` so the gallery still reads if JavaScript does not run.
 
+### Systems
+
+- [Microsoft 365 Project Delivery System](https://youtu.be/T4P-sKAvKSQ): centralises the project register, milestones, weekly reporting and finance flags in SharePoint, Lists and Power Automate.
+- [Supply Chain Command Center](https://youtu.be/KkHxX_XMlYY): brings inventory, orders, shipments and daily priorities into one Google Sheets and Apps Script view.
+- [3 Systems, 1 Answer](https://youtu.be/32KoNQftmXk): reconciles sales reports, paid orders and Xero invoices, then writes an exceptions report.
+
 ### n8n finance automations
 
 - [AI Does My Invoicing](https://youtu.be/8SFpYiB48Cw): prepares validated Xero draft invoices from Trello work orders and customer purchase orders.
-- [3 Systems, 1 Answer](https://youtu.be/32KoNQftmXk): reconciles sales reports, paid orders and Xero invoices, then writes an exceptions report.
 - [Invoice Backlog Automation in n8n](https://youtu.be/9fj8rmmpGPk): processes 200 validated orders in batches and rechecks Xero before each draft invoice.
 - [Automating Xero Payments Safely with n8n](https://youtu.be/37wigiSzDxY): records customer payments only after lock-date checks, human authorisation and a paid-status read-back.
 - [Testing AI Invoice Automation Before Release](https://youtu.be/FHM9lxI2rqk): tests Gemini purchase-order extraction and runs regression checks before live invoicing changes.
@@ -24,11 +29,6 @@ Video data lives in `assets/showcase-videos.js`. Matching cards are also written
 - [Shipping Preparation and QC Automation](https://youtu.be/_K2QF8WcXgE): catches address, customs and missing-detail errors before dispatch.
 - [Supplier PO Automation in n8n](https://youtu.be/Gfybxx-bgFQ): matches supplier purchasing to customer demand and links each purchase to the orders it covers.
 - [Shipping Document Automation in n8n](https://youtu.be/N_eBixLvy-c): matches emailed shipping documents to the exact purchase order and files them without duplicates.
-
-### Systems
-
-- [Supply Chain Command Center](https://youtu.be/KkHxX_XMlYY): brings inventory, orders, shipments and daily priorities into one Google Sheets and Apps Script view.
-- [Microsoft 365 Project Delivery System](https://youtu.be/T4P-sKAvKSQ): centralises the project register, milestones, weekly reporting and finance flags in SharePoint, Lists and Power Automate.
 
 ## Add a showcase video
 

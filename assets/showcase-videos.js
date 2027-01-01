@@ -15,6 +15,54 @@
 window.SHOWCASE_VIDEOS = [
 
     {
+        id: "microsoft-365",
+        group: "systems",
+        youtubeId: "T4P-sKAvKSQ",
+        videoTitle: "Microsoft 365 Project Delivery System",
+        kicker: "Business systems",
+        title: "Microsoft 365 project delivery system",
+        thumbnail: "assets/thumbnails/microsoft-365.webp",
+        problem: "Project status, milestones, weekly reporting and finance flags were spread across files and messages.",
+        solution: "SharePoint, Lists, Forms, Power Automate and Teams hold the project register, milestone ownership, weekly reporting and restricted finance visibility.",
+        summary: "Centralises the project register, milestones, weekly reporting and finance flags in SharePoint, Lists and Power Automate.",
+        impact: "About 4.5 hours saved per week.",
+        tools: ["SharePoint", "Lists", "Power Automate", "Teams"],
+        localCaseHref: "#work-sharepoint",
+        caseStudyLabel: "Read case study"
+    },
+
+    {
+        id: "command-center",
+        group: "systems",
+        youtubeId: "KkHxX_XMlYY",
+        videoTitle: "Supply Chain Command Center",
+        kicker: "Operating dashboard",
+        title: "Supply chain command center",
+        thumbnail: "assets/thumbnails/command-center.webp",
+        problem: "Inventory, orders, shipments and daily priorities were spread across several systems, so the daily review took too long.",
+        solution: "The dashboard shows home, operations and leadership KPI views. Missing source data is shown as a gap rather than filled with an estimate. The demonstration uses synthetic data.",
+        summary: "Brings inventory, orders, shipments and daily priorities into one Google Sheets and Apps Script view.",
+        impact: "About 5 hours saved per week.",
+        tools: ["Google Sheets", "Apps Script", "AI agents"]
+    },
+
+    {
+        id: "three-systems",
+        group: "systems",
+        featured: false,
+        youtubeId: "32KoNQftmXk",
+        videoTitle: "3 Systems, 1 Answer",
+        kicker: "Financial controls",
+        title: "Three-system financial reconciliation",
+        thumbnail: "assets/thumbnails/three-systems-one-answer.webp",
+        problem: "Sales reports, paid orders and invoices lived in three separate systems, so reconciling them by hand took hours, especially for historical orders.",
+        solution: "Sales reports, paid orders and invoices lived in three separate systems. An authorised user selects a sales report, and the workflow compares paid orders and invoices, then writes an exceptions report. Ledger changes stay out of scope.",
+        summary: "Reconciles sales reports, paid orders and Xero invoices across 200 orders, producing an Excel report of matched records and exceptions.",
+        impact: "About 8 hours saved per reconciliation.",
+        tools: ["n8n", "Trello", "Xero", "Excel", "Google Drive"]
+    },
+
+    {
         id: "ai-invoicing",
         group: "finance",
         featured: true,
@@ -31,22 +79,6 @@ window.SHOWCASE_VIDEOS = [
         caseStudyHref: "https://github.com/vicakoyo/victor-ai-automation/tree/main/projects/07-trello-xero-draft-invoicing",
         caseStudyLabel: "Read case study",
         localCaseHref: "#automation-invoicing"
-    },
-
-    {
-        id: "three-systems",
-        group: "finance",
-        featured: false,
-        youtubeId: "32KoNQftmXk",
-        videoTitle: "3 Systems, 1 Answer",
-        kicker: "Financial controls",
-        title: "Three-system financial reconciliation",
-        thumbnail: "assets/thumbnails/three-systems-one-answer.webp",
-        problem: "Sales reports, paid orders and invoices lived in three separate systems, so reconciling them by hand took hours, especially for historical orders.",
-        solution: "Sales reports, paid orders and invoices lived in three separate systems. An authorised user selects a sales report, and the workflow compares paid orders and invoices, then writes an exceptions report. Ledger changes stay out of scope.",
-        summary: "Reconciles sales reports, paid orders and Xero invoices across 200 orders, producing an Excel report of matched records and exceptions.",
-        impact: "About 8 hours saved per reconciliation.",
-        tools: ["n8n", "Trello", "Xero", "Excel", "Google Drive"]
     },
 
     {
@@ -152,38 +184,6 @@ window.SHOWCASE_VIDEOS = [
         summary: "Matches emailed shipping documents to the exact purchase order, checks confidentiality and files them without duplicates.",
         impact: "About 2.5 hours saved per week.",
         tools: ["n8n", "Gmail", "Trello"]
-    },
-
-    {
-        id: "command-center",
-        group: "systems",
-        youtubeId: "KkHxX_XMlYY",
-        videoTitle: "Supply Chain Command Center",
-        kicker: "Operating dashboard",
-        title: "Supply chain command center",
-        thumbnail: "assets/thumbnails/command-center.webp",
-        problem: "Inventory, orders, shipments and daily priorities were spread across several systems, so the daily review took too long.",
-        solution: "The dashboard shows home, operations and leadership KPI views. Missing source data is shown as a gap rather than filled with an estimate. The demonstration uses synthetic data.",
-        summary: "Brings inventory, orders, shipments and daily priorities into one Google Sheets and Apps Script view.",
-        impact: "About 5 hours saved per week.",
-        tools: ["Google Sheets", "Apps Script", "AI agents"]
-    },
-
-    {
-        id: "microsoft-365",
-        group: "systems",
-        youtubeId: "T4P-sKAvKSQ",
-        videoTitle: "Microsoft 365 Project Delivery System",
-        kicker: "Business systems",
-        title: "Microsoft 365 project delivery system",
-        thumbnail: "assets/thumbnails/microsoft-365.webp",
-        problem: "Project status, milestones, weekly reporting and finance flags were spread across files and messages.",
-        solution: "SharePoint, Lists, Forms, Power Automate and Teams hold the project register, milestone ownership, weekly reporting and restricted finance visibility.",
-        summary: "Centralises the project register, milestones, weekly reporting and finance flags in SharePoint, Lists and Power Automate.",
-        impact: "About 4.5 hours saved per week.",
-        tools: ["SharePoint", "Lists", "Power Automate", "Teams"],
-        localCaseHref: "#work-sharepoint",
-        caseStudyLabel: "Read case study"
     }
 
 ];
@@ -309,9 +309,9 @@ window.SHOWCASE_VIDEOS = [
     }
 
     const groups = [
+        { id: "systems", title: "Systems", className: "showcase-group showcase-group-systems" },
         { id: "finance", title: "n8n finance automations", className: "showcase-group showcase-group-finance" },
-        { id: "supply-chain", title: "Supply chain automations", className: "showcase-group" },
-        { id: "systems", title: "Systems", className: "showcase-group" }
+        { id: "supply-chain", title: "Supply chain automations", className: "showcase-group" }
     ];
 
     galleryRoot.innerHTML = groups.map(group => {
