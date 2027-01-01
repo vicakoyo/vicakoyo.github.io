@@ -12,6 +12,8 @@ Video data lives in `assets/showcase-videos.js`. Matching cards are also written
 
 ### Systems
 
+- [How I Built a Team of 15 AI Agents for E-Commerce Operations](https://youtu.be/4FcVkl34zZ8): 1 coordinator and 14 specialists supporting purchasing, fulfilment, invoicing, customer service and growth, with owner approval built in.
+- [How I Run Supply Chain Operations with 8 AI Agents](https://youtu.be/55Y-nitJXXQ): 1 coordinator and 7 specialists running daily supply chain checks across Shopify, Amazon, Walmart and Target, with approval rules I set.
 - [Microsoft 365 Project Delivery System](https://youtu.be/T4P-sKAvKSQ): centralises the project register, milestones, weekly reporting and finance flags in SharePoint, Lists and Power Automate.
 - [Supply Chain Command Center](https://youtu.be/KkHxX_XMlYY): brings inventory, orders, shipments and daily priorities into one Google Sheets and Apps Script view.
 - [3 Systems, 1 Answer](https://youtu.be/32KoNQftmXk): reconciles sales reports, paid orders and Xero invoices, then writes an exceptions report.

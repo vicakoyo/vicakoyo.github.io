@@ -992,6 +992,13 @@ a:hover { color: var(--navy); }
     gap: 8px;
 }
 
+/* Keep the play icon clear of the two-line titles on the agent posters. */
+[id^="showcase-agents-"] .lite-youtube-play::before,
+[id^="showcase-agents-"] .lite-youtube-play::after {
+    left: calc(100% - 38px);
+    top: calc(100% - 38px);
+}
+
 .gallery-card h3 { font-size: 1.35rem; }
 
 .gallery-card h3 a,

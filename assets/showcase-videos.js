@@ -15,6 +15,36 @@
 window.SHOWCASE_VIDEOS = [
 
     {
+        id: "agents-ecommerce",
+        group: "systems",
+        youtubeId: "4FcVkl34zZ8",
+        videoTitle: "How I Built a Team of 15 AI Agents for E-Commerce Operations",
+        kicker: "AI Agents for Operations",
+        title: "How I Built a Team of 15 AI Agents for E-Commerce Operations",
+        thumbnail: "assets/thumbnails/ecommerce-15-agents.webp",
+        problem: "Orders, shipments and invoices were spread across several systems and inboxes.",
+        solution: "I set the handover rules for each specialist. For example, the invoicing agent matches Stripe payments to Trello orders and prepares draft invoices in Xero.",
+        summary: "1 coordinator and 14 specialists supporting purchasing, fulfilment, invoicing, customer service and growth, with owner approval built in.",
+        impact: null,
+        tools: ["Grok Bot", "Stripe", "Trello", "Xero"]
+    },
+
+    {
+        id: "agents-supply-chain",
+        group: "systems",
+        youtubeId: "55Y-nitJXXQ",
+        videoTitle: "How I Run Supply Chain Operations with 8 AI Agents",
+        kicker: "AI Agents for Operations",
+        title: "How I Run Supply Chain Operations with 8 AI Agents",
+        thumbnail: "assets/thumbnails/supply-chain-8-agents.webp",
+        problem: "Daily checks spanned four sales channels, warehouse systems and inboxes.",
+        solution: "The coordinator checks Gmail and Slack and routes exceptions to the right specialist. I review proposed changes before they go live.",
+        summary: "1 coordinator and 7 specialists running daily supply chain checks across Shopify, Amazon, Walmart and Target, with approval rules I set.",
+        impact: null,
+        tools: ["Gmail", "Slack", "InfoPlus", "ShipBob"]
+    },
+
+    {
         id: "microsoft-365",
         group: "systems",
         youtubeId: "T4P-sKAvKSQ",
@@ -285,7 +315,7 @@ window.SHOWCASE_VIDEOS = [
                     '<p class="section-kicker">' + escapeHtml(video.kicker || video.videoTitle) + "</p>" +
                     '<h3><a href="' + youtubeWatchUrl(video.youtubeId) +
                     '" target="_blank" rel="noopener noreferrer">' + escapeHtml(video.title) + "</a></h3>" +
-                    '<p class="gallery-metric">' + escapeHtml(video.impact) + "</p>" +
+                    (video.impact ? '<p class="gallery-metric">' + escapeHtml(video.impact) + "</p>" : "") +
                     '<p class="gallery-summary">' + escapeHtml(video.summary || video.solution) + "</p>" +
                     '<div class="showcase-tools">' + toolsMarkup(video.tools) + "</div>" +
                     '<div class="showcase-links gallery-links">' + links.join("") + "</div>" +
